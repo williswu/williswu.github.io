@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>苏州澹宸信息科技有限公司 · Suzhou Danchen Information Technology Co., Ltd</title>
+<meta name="description" content="苏州澹宸信息科技有限公司（Suzhou Danchen Information Technology Co., Ltd）专注打造纯净、离线优先、无广告的儿童教育与家庭学习应用。旗下产品：单词宠物（WordPet）。">
+<link rel="icon" href="assets/wordpet-icon.png" type="image/png">
+<style>
+:root{
+  --bg:#fbfbfd;--card:#ffffff;--ink:#1d1d1f;--muted:#6e6e73;
+  --accent:#0071e3;--accent-soft:#e8f3ff;--warm:#ff9500;--line:#e5e5ea;
+  --radius:20px;--shadow:0 12px 32px rgba(0,0,0,.06);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB","Helvetica Neue",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.nav{
+  position:sticky;top:0;z-index:20;
+  background:rgba(251,251,253,.88);backdrop-filter:saturate(180%) blur(16px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{
+  max-width:1040px;margin:0 auto;padding:14px 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:16px;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand-dot{
+  width:32px;height:32px;border-radius:10px;
+  background:linear-gradient(135deg,#0071e3,#34aadc);
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:-.5px;
+}
+.brand small{display:block;font-size:11px;font-weight:500;color:var(--muted);line-height:1.2}
+.links{display:flex;gap:22px;font-size:14px;font-weight:500}
+.links a{color:var(--ink)}
+.links a:hover{color:var(--accent);text-decoration:none}
+
+.container{max-width:1040px;margin:0 auto;padding:0 24px}
+
+.hero{
+  padding:72px 0 56px;text-align:center;
+}
+.badge{
+  display:inline-block;padding:6px 14px;border-radius:999px;
+  background:var(--accent-soft);color:var(--accent);font-size:13px;font-weight:600;margin-bottom:20px;
+}
+.hero h1{
+  font-size:clamp(30px,5vw,48px);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-bottom:14px;
+}
+.hero .en-title{
+  font-size:clamp(16px,2.4vw,21px);font-weight:600;color:var(--muted);margin-bottom:22px;
+}
+.hero p{
+  max-width:680px;margin:0 auto 28px;font-size:17px;color:var(--muted);
+}
+.hero-cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;border-radius:999px;
+  font-size:15px;font-weight:600;transition:transform .15s ease,opacity .15s ease;
+}
+.btn:hover{text-decoration:none;opacity:.92;transform:translateY(-1px)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
+
+section{padding:44px 0}
+.sec-head{margin-bottom:28px}
+.sec-head h2{font-size:28px;font-weight:700;letter-spacing:-.015em}
+.sec-head p{color:var(--muted);font-size:15px;margin-top:4px}
+
+.product-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:36px;
+  display:grid;grid-template-columns:128px 1fr;gap:32px;align-items:start;
+}
+.app-icon{
+  width:128px;height:128px;border-radius:28px;object-fit:cover;
+  box-shadow:0 10px 24px rgba(0,0,0,.12);border:1px solid rgba(0,0,0,.06);
+}
+.product-title{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.product-title h3{font-size:26px;font-weight:800}
+.pill{
+  font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;
+  background:#fff4e5;color:#b25e00;
+}
+.product-desc{font-size:16px;color:#333;margin-bottom:18px}
+.feature-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:20px 0 24px;
+}
+.feat{
+  background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px;
+}
+.feat strong{display:block;font-size:15px;margin-bottom:4px}
+.feat span{font-size:13px;color:var(--muted)}
+.product-links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:600}
+
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;
+}
+.card h3{font-size:18px;font-weight:700;margin-bottom:12px}
+.card p{font-size:14.5px;color:#3a3a3c;margin-bottom:10px}
+.info-list{list-style:none;display:grid;gap:12px;font-size:14.5px}
+.info-list li{display:flex;flex-direction:column;border-bottom:1px solid #f0f0f5;padding-bottom:10px}
+.info-list li:last-child{border-bottom:none;padding-bottom:0}
+.info-list .label{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+.info-list .val{color:var(--ink);font-weight:500;margin-top:2px}
+
+footer{
+  margin-top:56px;border-top:1px solid var(--line);padding:36px 24px;
+  text-align:center;color:var(--muted);font-size:13px;background:#fff;
+}
+footer .foot-links{display:flex;justify-content:center;gap:20px;margin-bottom:14px;flex-wrap:wrap}
+footer .foot-links a{color:var(--muted)}
+footer .foot-links a:hover{color:var(--ink)}
+
+@media(max-width:720px){
+  .product-card{grid-template-columns:1fr;padding:24px;gap:20px}
+  .app-icon{width:96px;height:96px;border-radius:22px}
+  .hero{padding:48px 0 36px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/">
+      <span class="brand-dot">DC</span>
+      <span>
+        苏州澹宸信息科技有限公司
+        <small>Suzhou Danchen Information Technology Co., Ltd</small>
+      </span>
+    </a>
+    <nav class="links">
+      <a href="#products">产品 Products</a>
+      <a href="#about">关于我们 About</a>
+      <a href="support/">技术支持 Support</a>
+      <a href="privacy/">隐私政策 Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <span class="badge">Education Software Studio · 教育软件研发</span>
+    <h1>苏州澹宸信息科技有限公司</h1>
+    <div class="en-title">Suzhou Danchen Information Technology Co., Ltd</div>
+    <p>
+      专注打造<strong>完全离线优先、无广告打扰、保护儿童隐私</strong>的家庭与小学英语学习应用。<br>
+      Building offline-first, ad-free, privacy-respecting educational apps for children and families.
+    </p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#products">了解旗舰产品 · 单词宠物</a>
+      <a class="btn btn-secondary" href="support/">技术支持与联系 Support</a>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="sec-head">
+      <h2>旗下产品 · Our Product</h2>
+      <p>用心做好每一款让孩子愿意主动打开的学习应用</p>
+    </div>
+
+    <div class="product-card">
+      <img class="app-icon" src="assets/wordpet-icon.png" alt="单词宠物 WordPet App Icon">
+      <div>
+        <div class="product-title">
+          <h3>单词宠物 · WordPet</h3>
+          <span class="pill">iOS / iPadOS</span>
+        </div>
+        <p class="product-desc">
+          专为小学三至六年级孩子打造的<strong>完全离线背单词 + 3D 宠物养成</strong>应用。每记住一个单词，专属小宠物就会成长升级；全部词表、卡通配图与英美标准双音均内置于应用包内，无网络也能流畅学习，无广告、不弹窗。
+        </p>
+        <p class="product-desc" style="color:var(--muted);font-size:14px">
+          An offline-first English vocabulary learning app for elementary school students featuring interactive 3D pet companionship, curriculum-aligned wordbooks, bespoke illustrations, and dual UK/US audio pronunciation — with zero ads and optional encrypted multi-device sync.
+        </p>
+
+        <div class="feature-grid">
+          <div class="feat">
+            <strong>🐾 宠物养成激励</strong>
+            <span>背词赚金币与粮食，陪伴宠物成长升级，激发孩子主动学习兴趣。</span>
+          </div>
+          <div class="feat">
+            <strong>📚 教材词表同步</strong>
+            <span>覆盖译林版三上至六下共 8 册，逐词配有原创配图与英美标准双音。</span>
+          </div>
+          <div class="feat">
+            <strong>📶 完全离线可用</strong>
+            <span>词表、图片、发音全量本地打包，无网环境照常学习，零流量消耗。</span>
+          </div>
+          <div class="feat">
+            <strong>🛡️ 纯净隐私守护</strong>
+            <span>无广告、无第三方追踪 SDK；支持可选家长邮箱云同步与一键注销账号。</span>
+          </div>
+        </div>
+
+        <div class="product-links">
+          <a href="support/">查看技术支持与 FAQ →</a>
+          <a href="privacy/">阅读隐私政策 Privacy Policy →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="sec-head">
+      <h2>关于我们 · About &amp; Contact</h2>
+      <p>企业主体信息与官方联系方式</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>企业简介 · Company Profile</h3>
+        <p>
+          <strong>苏州澹宸信息科技有限公司</strong>成立于 2025 年 5 月，位于江苏省苏州市昆山市。公司聚焦移动端软件设计与儿童数字化学习工具研发，坚持“零广告、重体验、守隐私”的产品理念，致力于为家庭提供安全、可靠、有趣的教育软件。
+        </p>
+        <p style="color:var(--muted)">
+          <strong>Suzhou Danchen Information Technology Co., Ltd</strong> (founded May 2025 in Kunshan, Suzhou, Jiangsu Province, China) is an independent software company focused on developing safe, ad-free, high-craft mobile learning applications for Apple platforms (iOS &amp; iPadOS).
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>公司信息 · Corporate Information</h3>
+        <ul class="info-list">
+          <li>
+            <span class="label">企业全称 / Legal Name</span>
+            <span class="val">苏州澹宸信息科技有限公司<br>Suzhou Danchen Information Technology Co., Ltd</span>
+          </li>
+          <li>
+            <span class="label">办公地址 / Office Address</span>
+            <span class="val">江苏省苏州市昆山市张浦镇南港望江路187、189号<br>No. 187, 189 Wangjiang Road, Nangang, Zhangpu Town, Kunshan City, Suzhou, Jiangsu Province 215322, P.R. China</span>
+          </li>
+          <li>
+            <span class="label">官方联系邮箱 / Contact Email</span>
+            <span class="val"><a href="mailto:372167220@qq.com">372167220@qq.com</a></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-links">
+    <a href="/">首页 Home</a>
+    <a href="support/">技术支持 Support</a>
+    <a href="privacy/">隐私政策 Privacy Policy</a>
+    <a href="mailto:372167220@qq.com">联系我们 Contact</a>
+  </div>
+  <p>© 2025–2026 苏州澹宸信息科技有限公司 · Suzhou Danchen Information Technology Co., Ltd. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
