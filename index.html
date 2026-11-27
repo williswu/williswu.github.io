@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>苏州澹宸信息科技有限公司 · Suzhou Danchen Information Technology Co., Ltd</title>
 <meta name="description" content="苏州澹宸信息科技有限公司（Suzhou Danchen Information Technology Co., Ltd）专注打造纯净、离线优先、无广告的儿童教育与家庭学习应用。旗下产品：单词宠物（WordPet）。">
-<link rel="icon" href="assets/wordpet-icon.png" type="image/png">
+<link rel="icon" href="assets/danchen-mark.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/danchen-mark.png">
 <style>
 :root{
   --bg:#fbfbfd;--card:#ffffff;--ink:#1d1d1f;--muted:#6e6e73;
@@ -31,10 +32,11 @@ a:hover{text-decoration:underline}
 }
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:16px;text-decoration:none}
 .brand:hover{text-decoration:none}
-.brand-dot{
-  width:32px;height:32px;border-radius:10px;
-  background:linear-gradient(135deg,#0071e3,#34aadc);
-  color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:-.5px;
+.brand-logo{
+  width:38px;height:38px;object-fit:contain;display:block;
+}
+.hero-logo{
+  width:min(360px,82vw);height:auto;display:block;margin:0 auto 24px;
 }
 .brand small{display:block;font-size:11px;font-weight:500;color:var(--muted);line-height:1.2}
 .links{display:flex;gap:22px;font-size:14px;font-weight:500}
@@ -131,7 +133,7 @@ footer .foot-links a:hover{color:var(--ink)}
 <header class="nav">
   <div class="nav-inner">
     <a class="brand" href="/">
-      <span class="brand-dot">DC</span>
+      <img class="brand-logo" src="assets/danchen-mark.png" alt="苏州澹宸信息科技有限公司 Logo">
       <span>
         苏州澹宸信息科技有限公司
         <small>Suzhou Danchen Information Technology Co., Ltd</small>
@@ -148,9 +150,8 @@ footer .foot-links a:hover{color:var(--ink)}
 
 <main class="container">
   <section class="hero">
+    <img class="hero-logo" src="assets/danchen-logo-full.png" alt="苏州澹宸信息科技有限公司 Suzhou Danchen Information Technology Co., Ltd">
     <span class="badge">Education Software Studio · 教育软件研发</span>
-    <h1>苏州澹宸信息科技有限公司</h1>
-    <div class="en-title">Suzhou Danchen Information Technology Co., Ltd</div>
     <p>
       专注打造<strong>完全离线优先、无广告打扰、保护儿童隐私</strong>的家庭与小学英语学习应用。<br>
       Building offline-first, ad-free, privacy-respecting educational apps for children and families.
