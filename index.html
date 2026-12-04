@@ -2,318 +2,527 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>苏州澹宸信息科技有限公司 · Suzhou Danchen Information Technology Co., Ltd</title>
-<meta name="description" content="苏州澹宸信息科技有限公司（Suzhou Danchen Information Technology Co., Ltd）专注打造纯净、离线优先、无广告的高体验 Apple 平台应用。旗下产品：单词宠物（WordPet）、HomePort 远程桌面。">
+<meta name="description" content="苏州澹宸信息科技有限公司（Suzhou Danchen Information Technology Co., Ltd）专注打造纯净、离线优先、无广告的高体验 Apple 平台应用。旗下产品：HomePort 远程桌面、单词宠物（WordPet）。">
 <link rel="icon" href="assets/danchen-mark.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/danchen-mark.png">
 <style>
 :root{
-  --bg:#fbfbfd;--card:#ffffff;--ink:#1d1d1f;--muted:#6e6e73;
-  --accent:#0071e3;--accent-soft:#e8f3ff;--warm:#ff9500;--line:#e5e5ea;
-  --radius:20px;--shadow:0 12px 32px rgba(0,0,0,.06);
+  --bg-light:#ffffff;
+  --bg-alt:#f5f5f7;
+  --bg-hero:#fbfbfd;
+  --bg-dark:#000000;
+  --surface-dark:#161617;
+  --ink:#1d1d1f;
+  --muted:#6e6e73;
+  --ink-dark:#f5f5f7;
+  --muted-dark:#a1a1a6;
+  --accent:#0071e3;
+  --accent-hover:#0077ed;
+  --accent-dark:#2997ff;
+  --hairline:rgba(0,0,0,.08);
+  --hairline-dark:rgba(255,255,255,.14);
+  --radius-lg:28px;
+  --radius-md:20px;
 }
+
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
-  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB","Helvetica Neue",sans-serif;
-  background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","PingFang SC","Hiragino Sans GB","Helvetica Neue",sans-serif;
+  background:var(--bg-light);
+  color:var(--ink);
+  line-height:1.58;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
 }
+
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
-.nav{
-  position:sticky;top:0;z-index:20;
-  background:rgba(251,251,253,.88);backdrop-filter:saturate(180%) blur(16px);
-  border-bottom:1px solid var(--line);
+
+/* Sticky Apple-style frosted nav */
+.site-nav{
+  position:sticky;top:0;z-index:50;
+  height:52px;
+  background:rgba(251,251,253,.82);
+  backdrop-filter:saturate(180%) blur(20px);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);
+  border-bottom:1px solid var(--hairline);
 }
 .nav-inner{
-  max-width:1040px;margin:0 auto;padding:14px 24px;
-  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  max-width:1080px;height:100%;margin:0 auto;padding:0 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
 }
-.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:16px;text-decoration:none}
+.brand{
+  display:flex;align-items:center;gap:10px;color:var(--ink);
+  font-weight:600;font-size:15px;letter-spacing:-.01em;white-space:nowrap;
+}
 .brand:hover{text-decoration:none}
-.brand-logo{
-  width:38px;height:38px;object-fit:contain;display:block;
+.brand-logo{width:28px;height:28px;object-fit:contain;display:block;border-radius:6px}
+.brand-sub{font-size:11px;font-weight:400;color:var(--muted);margin-left:6px}
+
+.nav-links{
+  display:flex;align-items:center;gap:24px;
+  font-size:13px;font-weight:400;letter-spacing:-.01em;
+}
+.nav-links a{color:var(--ink);opacity:.86;transition:opacity .18s ease,color .18s ease;white-space:nowrap}
+.nav-links a:hover{opacity:1;color:var(--accent);text-decoration:none}
+
+/* Layout containers */
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.wrap-narrow{max-width:860px;margin:0 auto;padding:0 24px}
+
+/* Buttons & Apple-style text links */
+.cta-row{
+  display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;
+}
+.btn-pill{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:12px 24px;border-radius:999px;
+  font-size:15px;font-weight:500;letter-spacing:-.01em;
+  background:var(--accent);color:#fff;
+  transition:background .2s ease,transform .2s ease;
+}
+.btn-pill:hover{background:var(--accent-hover);text-decoration:none;transform:translateY(-1px)}
+.btn-pill.outline{
+  background:transparent;color:var(--accent);border:1px solid var(--accent);
+}
+.btn-pill.outline:hover{background:rgba(0,113,227,.06)}
+
+.link-arrow{
+  display:inline-flex;align-items:center;gap:4px;
+  font-size:16px;font-weight:400;color:var(--accent);
+}
+.link-arrow::after{content:"›";font-size:19px;line-height:1;transition:transform .18s ease}
+.link-arrow:hover::after{transform:translateX(3px)}
+.dark-band .link-arrow{color:var(--accent-dark)}
+
+/* Hero Band */
+.hero-band{
+  background:radial-gradient(120% 80% at 50% 0%,#ffffff 0%,var(--bg-hero) 65%,#f2f3f7 100%);
+  padding:72px 0 88px;
+  text-align:center;
 }
 .hero-logo{
-  width:min(360px,82vw);height:auto;display:block;margin:0 auto 24px;
+  width:min(320px,76vw);height:auto;display:block;margin:0 auto 28px;
 }
-.brand small{display:block;font-size:11px;font-weight:500;color:var(--muted);line-height:1.2}
-.links{display:flex;gap:22px;font-size:14px;font-weight:500}
-.links a{color:var(--ink)}
-.links a:hover{color:var(--accent);text-decoration:none}
+.hero-title{
+  font-size:clamp(34px,5.6vw,60px);
+  font-weight:700;letter-spacing:-.03em;line-height:1.12;
+  color:var(--ink);margin-bottom:16px;
+}
+.hero-sub{
+  max-width:640px;margin:0 auto 10px;
+  font-size:clamp(17px,2.2vw,21px);font-weight:400;line-height:1.5;color:var(--ink);
+}
+.hero-sub-en{
+  max-width:660px;margin:0 auto 34px;
+  font-size:15px;line-height:1.55;color:var(--muted);
+}
 
-.container{max-width:1040px;margin:0 auto;padding:0 24px}
+/* Full-bleed Product Stages */
+.stage{padding:96px 0;scroll-margin-top:52px}
+.dark-band{
+  background:radial-gradient(90% 60% at 50% 18%,#162133 0%,#000000 68%);
+  color:var(--ink-dark);
+}
+.light-alt-band{background:var(--bg-alt);color:var(--ink)}
+.light-band{background:var(--bg-light);color:var(--ink)}
 
-.hero{
-  padding:72px 0 56px;text-align:center;
+.stage-header{text-align:center;max-width:740px;margin:0 auto 48px}
+.app-badge-row{
+  display:inline-flex;align-items:center;gap:12px;margin-bottom:18px;
 }
-.badge{
-  display:inline-block;padding:6px 14px;border-radius:999px;
-  background:var(--accent-soft);color:var(--accent);font-size:13px;font-weight:600;margin-bottom:20px;
+.app-icon-sm{
+  width:52px;height:52px;border-radius:13px;object-fit:cover;
+  box-shadow:0 8px 20px rgba(0,0,0,.22);
 }
-.hero h1{
-  font-size:clamp(30px,5vw,48px);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-bottom:14px;
+.eyebrow{
+  font-size:15px;font-weight:600;letter-spacing:.01em;text-align:left;line-height:1.25;
 }
-.hero .en-title{
-  font-size:clamp(16px,2.4vw,21px);font-weight:600;color:var(--muted);margin-bottom:22px;
-}
-.hero p{
-  max-width:680px;margin:0 auto 28px;font-size:17px;color:var(--muted);
-}
-.hero-cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;border-radius:999px;
-  font-size:15px;font-weight:600;transition:transform .15s ease,opacity .15s ease;
-}
-.btn:hover{text-decoration:none;opacity:.92;transform:translateY(-1px)}
-.btn-primary{background:var(--accent);color:#fff}
-.btn-secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.eyebrow span{display:block;font-size:12px;font-weight:500;color:var(--muted)}
+.dark-band .eyebrow span{color:var(--muted-dark)}
 
-section{padding:44px 0}
-.sec-head{margin-bottom:28px}
-.sec-head h2{font-size:28px;font-weight:700;letter-spacing:-.015em}
-.sec-head p{color:var(--muted);font-size:15px;margin-top:4px}
+.stage-title{
+  font-size:clamp(32px,5vw,52px);
+  font-weight:700;letter-spacing:-.03em;line-height:1.12;
+  margin-bottom:18px;
+}
+.grad-blue{
+  background:linear-gradient(120deg,#ffffff 15%,#6cb4ff 55%,#2997ff 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.grad-warm{
+  background:linear-gradient(120deg,#1d1d1f 15%,#0071e3 65%,#5e5ce6 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.stage-desc{
+  font-size:18px;line-height:1.6;color:var(--muted);margin-bottom:10px;
+}
+.dark-band .stage-desc{color:#d2d2d7}
+.stage-desc-en{
+  font-size:14.5px;line-height:1.6;color:var(--muted);
+}
+.dark-band .stage-desc-en{color:var(--muted-dark)}
 
-.product-card{
-  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-  box-shadow:var(--shadow);padding:36px;
-  display:grid;grid-template-columns:128px 1fr;gap:32px;align-items:start;
+/* Keynote Video Stage */
+.video-stage{
+  max-width:960px;margin:0 auto 48px;
+  border-radius:var(--radius-lg);overflow:hidden;
+  background:#050608;
+  border:1px solid var(--hairline);
+  box-shadow:0 28px 70px rgba(0,0,0,.16);
 }
-.app-icon{
-  width:128px;height:128px;border-radius:28px;object-fit:cover;
-  box-shadow:0 10px 24px rgba(0,0,0,.12);border:1px solid rgba(0,0,0,.06);
+.dark-band .video-stage{
+  border-color:var(--hairline-dark);
+  box-shadow:0 30px 90px rgba(41,151,255,.14),0 20px 60px rgba(0,0,0,.65);
 }
-.product-title{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
-.product-title h3{font-size:26px;font-weight:800}
-.pill{
-  font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;
-  background:#fff4e5;color:#b25e00;
-}
-.product-desc{font-size:16px;color:#333;margin-bottom:18px}
-.feature-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:20px 0 24px;
-}
-.feat{
-  background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px;
-}
-.feat strong{display:block;font-size:15px;margin-bottom:4px}
-.feat span{font-size:13px;color:var(--muted)}
-.product-links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.video-stage video{width:100%;display:block;aspect-ratio:16/9;background:#050608}
 
-.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.card{
-  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;
+/* Apple Bento Grid */
+.bento{
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  gap:18px;
+  margin-bottom:44px;
 }
-.card h3{font-size:18px;font-weight:700;margin-bottom:12px}
-.card p{font-size:14.5px;color:#3a3a3c;margin-bottom:10px}
-.info-list{list-style:none;display:grid;gap:12px;font-size:14.5px}
-.info-list li{display:flex;flex-direction:column;border-bottom:1px solid #f0f0f5;padding-bottom:10px}
-.info-list li:last-child{border-bottom:none;padding-bottom:0}
-.info-list .label{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
-.info-list .val{color:var(--ink);font-weight:500;margin-top:2px}
+.bento-tile{
+  border-radius:var(--radius-md);
+  padding:28px 28px 30px;
+  display:flex;flex-direction:column;justify-content:space-between;gap:12px;
+}
+.dark-band .bento-tile{
+  background:var(--surface-dark);
+  border:1px solid rgba(255,255,255,.08);
+}
+.light-alt-band .bento-tile{
+  background:#ffffff;
+}
+.span-7{grid-column:span 7}
+.span-5{grid-column:span 5}
+.span-6{grid-column:span 6}
 
+.bento-kicker{
+  font-size:clamp(24px,3vw,32px);
+  font-weight:700;letter-spacing:-.025em;line-height:1.15;
+}
+.dark-band .bento-kicker{color:#fff}
+.bento-kicker em{font-style:normal;color:var(--accent)}
+.dark-band .bento-kicker em{color:var(--accent-dark)}
+.bento-title{font-size:17px;font-weight:600;margin-bottom:4px}
+.bento-copy{font-size:14.5px;line-height:1.6;color:var(--muted)}
+.dark-band .bento-copy{color:var(--muted-dark)}
+
+/* About & Corporate Info */
+.about-head{text-align:center;margin-bottom:48px}
+.about-head h2{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.025em;margin-bottom:8px}
+.about-head p{font-size:17px;color:var(--muted)}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.about-prose h3,.about-meta h3{font-size:19px;font-weight:600;margin-bottom:14px;letter-spacing:-.01em}
+.about-prose p{font-size:15.5px;line-height:1.72;color:var(--ink);margin-bottom:14px}
+.about-prose p.en{font-size:14px;color:var(--muted)}
+
+.meta-list{list-style:none}
+.meta-list li{
+  padding:14px 0;border-bottom:1px solid var(--hairline);
+  display:flex;flex-direction:column;gap:4px;
+}
+.meta-list li:first-child{padding-top:0}
+.meta-list li:last-child{border-bottom:none}
+.meta-label{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.meta-val{font-size:14.5px;color:var(--ink);line-height:1.55}
+
+/* Apple-style Footer */
 footer{
-  margin-top:56px;border-top:1px solid var(--line);padding:36px 24px;
-  text-align:center;color:var(--muted);font-size:13px;background:#fff;
+  background:var(--bg-alt);
+  border-top:1px solid var(--hairline);
+  padding:32px 24px 40px;
+  color:var(--muted);
+  font-size:12px;
 }
-footer .foot-links{display:flex;justify-content:center;gap:20px;margin-bottom:14px;flex-wrap:wrap}
-footer .foot-links a{color:var(--muted)}
-footer .foot-links a:hover{color:var(--ink)}
+.foot-inner{
+  max-width:1080px;margin:0 auto;
+  display:flex;flex-direction:column;gap:14px;
+}
+.foot-top{
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
+  padding-bottom:14px;border-bottom:1px solid var(--hairline);
+}
+.foot-links{display:flex;gap:22px;flex-wrap:wrap}
+.foot-links a{color:#424245}
+.foot-links a:hover{color:var(--ink)}
 
-@media(max-width:720px){
-  .product-card{grid-template-columns:1fr;padding:24px;gap:20px}
-  .app-icon{width:96px;height:96px;border-radius:22px}
-  .hero{padding:48px 0 36px}
+/* Scroll Reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal.is-visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* Responsive */
+@media(max-width:840px){
+  .brand-sub{display:none}
+  .span-7,.span-5,.span-6{grid-column:span 12}
+  .about-grid{grid-template-columns:1fr;gap:32px}
+}
+@media(max-width:640px){
+  .nav-links{gap:14px;font-size:12px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .hero-band{padding:52px 0 64px}
+  .stage{padding:64px 0}
+  .video-stage{border-radius:18px;margin-bottom:32px}
+  .bento-tile{padding:22px}
 }
 </style>
 </head>
 <body>
 
-<header class="nav">
+<header class="site-nav">
   <div class="nav-inner">
     <a class="brand" href="/">
       <img class="brand-logo" src="assets/danchen-mark.png" alt="苏州澹宸信息科技有限公司 Logo">
-      <span>
-        苏州澹宸信息科技有限公司
-        <small>Suzhou Danchen Information Technology Co., Ltd</small>
-      </span>
+      <span>苏州澹宸</span>
+      <span class="brand-sub">Suzhou Danchen</span>
     </a>
-    <nav class="links">
-      <a href="#products">产品 Products</a>
-      <a href="beta/">单词宠物公测</a>
-      <a href="homeport-beta/">HomePort 公测</a>
-      <a href="#about">关于我们 About</a>
-      <a href="support/">技术支持 Support</a>
-      <a href="privacy/">隐私政策 Privacy</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#homeport">HomePort</a>
+      <a href="#wordpet">单词宠物</a>
+      <a href="#about">关于我们</a>
+      <a href="support/">技术支持</a>
+      <a href="privacy/">隐私政策</a>
     </nav>
   </div>
 </header>
 
-<main class="container">
-  <section class="hero">
-    <img class="hero-logo" src="assets/danchen-logo-full.png" alt="苏州澹宸信息科技有限公司 Suzhou Danchen Information Technology Co., Ltd">
-    <span class="badge">Software Studio · 软件研发工作室</span>
-    <p>
-      专注打造<strong>无广告打扰、重体验、守隐私</strong>的高品质 Apple 平台应用——从儿童教育到随身远程工作。<br>
-      Building ad-free, high-craft, privacy-respecting apps for Apple platforms — from children's education to remote work on the go.
-    </p>
-    <div class="hero-cta">
-      <a class="btn btn-primary" href="beta/">🎁 单词宠物 · TestFlight 公测</a>
-      <a class="btn btn-secondary" href="homeport-beta/">🏠 HomePort · TestFlight 公测</a>
-    </div>
-  </section>
-
-  <section id="products">
-    <div class="sec-head">
-      <h2>旗下产品 · Our Products</h2>
-      <p>用心做好每一款让用户愿意主动打开的应用</p>
-    </div>
-
-    <div class="product-card">
-      <img class="app-icon" src="assets/wordpet-icon.png" alt="单词宠物 WordPet App Icon">
-      <div>
-        <div class="product-title">
-          <h3>单词宠物 · WordPet</h3>
-          <span class="pill">iOS / iPadOS</span>
-        </div>
-        <p class="product-desc">
-          专为小学三至六年级孩子打造的<strong>完全离线背单词 + 3D 宠物养成</strong>应用。每记住一个单词，专属小宠物就会成长升级；全部词表、卡通配图与英美标准双音均内置于应用包内，无网络也能流畅学习，无广告、不弹窗。
-        </p>
-        <p class="product-desc" style="color:var(--muted);font-size:14px">
-          An offline-first English vocabulary learning app for elementary school students featuring interactive 3D pet companionship, curriculum-aligned wordbooks, bespoke illustrations, and dual UK/US audio pronunciation — with zero ads and optional encrypted multi-device sync.
-        </p>
-
-        <div class="feature-grid">
-          <div class="feat">
-            <strong>🐾 宠物养成激励</strong>
-            <span>背词赚金币与粮食，陪伴宠物成长升级，激发孩子主动学习兴趣。</span>
-          </div>
-          <div class="feat">
-            <strong>📚 教材词表同步</strong>
-            <span>覆盖译林版三上至六下共 8 册，逐词配有原创配图与英美标准双音。</span>
-          </div>
-          <div class="feat">
-            <strong>📶 完全离线可用</strong>
-            <span>词表、图片、发音全量本地打包，无网环境照常学习，零流量消耗。</span>
-          </div>
-          <div class="feat">
-            <strong>🛡️ 纯净隐私守护</strong>
-            <span>无广告、无第三方追踪 SDK；支持可选家长邮箱云同步与一键注销账号。</span>
-          </div>
-        </div>
-
-        <div style="margin:22px 0 24px;border-radius:16px;overflow:hidden;background:#07080c;border:1px solid rgba(0,0,0,.08);box-shadow:0 14px 36px rgba(0,0,0,.14)">
-          <video controls playsinline preload="metadata" poster="assets/wordpet-poster.jpg" style="width:100%;display:block;aspect-ratio:16/9;background:#07080c">
-            <source src="assets/wordpet-keynote.mp4" type="video/mp4">
-            您的浏览器不支持 HTML5 视频播放。
-          </video>
-        </div>
-
-        <div class="product-links">
-          <a href="beta/">🎁 免费参加 TestFlight 公测 →</a>
-          <a href="support/">查看技术支持与 FAQ →</a>
-          <a href="privacy/">阅读隐私政策 Privacy Policy →</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="product-card" style="margin-top:28px">
-      <img class="app-icon" src="assets/homeport-icon.png" alt="HomePort App Icon">
-      <div>
-        <div class="product-title">
-          <h3>HomePort</h3>
-          <span class="pill">iPhone / iPad</span>
-        </div>
-        <p class="product-desc">
-          出门在外，<strong>iPad + HomePort，就是把家里的 Mac mini 带在身边</strong>。基于 Apple 原生屏幕共享协议，60 帧真画面连声音一起带回来；妙控键盘一摊开，训练在跑、编译在跑——iPad 是壳，Mac 是核。掀开盖，就回家。
-        </p>
-        <p class="product-desc" style="color:var(--muted);font-size:14px">
-          Take your home Mac mini wherever you go. HomePort streams your Mac over the native Apple Screen Sharing protocol at 60 fps with audio — with the Magic Keyboard attached, your iPad becomes a full Mac workstation. Open the cover, and you're home.
-        </p>
-
-        <div class="feature-grid">
-          <div class="feat">
-            <strong>🍎 Apple 原生协议</strong>
-            <span>基于系统自带屏幕共享（High Performance HEVC），60fps 真画面 + 声音，无需第三方服务端。</span>
-          </div>
-          <div class="feat">
-            <strong>⌨️ 键盘 · 触控板 · Pencil</strong>
-            <span>妙控键盘全键位直通，触控板光标 1:1，Apple Pencil 精准指针，iPad 秒变 Mac 工作站。</span>
-          </div>
-          <div class="feat">
-            <strong>🔒 端到端加密</strong>
-            <span>画面数据端到端加密传输，不经过第三方服务器明文落地，隐私完全属于你。</span>
-          </div>
-          <div class="feat">
-            <strong>🏠 掀开盖，就回家</strong>
-            <span>同一账号登录，设备自动发现，零配置 NAT 穿透——高铁、咖啡馆、酒店，秒回自家桌面。</span>
-          </div>
-        </div>
-
-        <div style="margin:22px 0 24px;border-radius:16px;overflow:hidden;background:#07080c;border:1px solid rgba(0,0,0,.08);box-shadow:0 14px 36px rgba(0,0,0,.14)">
-          <video controls playsinline preload="metadata" poster="assets/homeport-poster.jpg" style="width:100%;display:block;aspect-ratio:16/9;background:#07080c">
-            <source src="assets/homeport-keynote.mp4" type="video/mp4">
-            您的浏览器不支持 HTML5 视频播放。
-          </video>
-        </div>
-
-        <div class="product-links">
-          <a href="homeport-beta/">🏠 免费参加 TestFlight 公测 →</a>
-          <a href="support/">查看技术支持与 FAQ →</a>
-          <a href="privacy/">阅读隐私政策 Privacy Policy →</a>
-        </div>
+<main>
+  <!-- Hero -->
+  <section class="hero-band">
+    <div class="wrap">
+      <img class="hero-logo" src="assets/danchen-logo-full.png" alt="苏州澹宸信息科技有限公司 Suzhou Danchen Information Technology Co., Ltd">
+      <h1 class="hero-title">纯净体验，为 Apple 平台而生。</h1>
+      <p class="hero-sub">
+        无广告打扰、重细节打磨、守用户隐私——从随身远程桌面到儿童离线学习，用心做好每一款你愿意主动打开的应用。
+      </p>
+      <p class="hero-sub-en">
+        Building ad-free, high-craft, privacy-respecting apps for Apple platforms — from remote Mac productivity on the go to offline-first children's education.
+      </p>
+      <div class="cta-row">
+        <a class="btn-pill" href="#homeport">探索 HomePort</a>
+        <a class="btn-pill outline" href="#wordpet">探索 单词宠物</a>
       </div>
     </div>
   </section>
 
-  <section id="about">
-    <div class="sec-head">
-      <h2>关于我们 · About &amp; Contact</h2>
-      <p>企业主体信息与官方联系方式</p>
-    </div>
-
-    <div class="grid-2">
-      <div class="card">
-        <h3>企业简介 · Company Profile</h3>
-        <p>
-          <strong>苏州澹宸信息科技有限公司</strong>成立于 2025 年 5 月，位于江苏省苏州市昆山市。公司聚焦移动端软件设计，坚持“零广告、重体验、守隐私”的产品理念，产品覆盖儿童教育（单词宠物）与个人远程生产力（HomePort）两大方向。
+  <!-- HomePort: Dark Pro Stage -->
+  <section id="homeport" class="stage dark-band">
+    <div class="wrap">
+      <div class="stage-header reveal">
+        <div class="app-badge-row">
+          <img class="app-icon-sm" src="assets/homeport-icon.png" alt="HomePort App Icon">
+          <div class="eyebrow">
+            HomePort
+            <span>iPhone / iPad</span>
+          </div>
+        </div>
+        <h2 class="stage-title grad-blue">iPad 是壳，Mac 是核。<br>掀开盖，就回家。</h2>
+        <p class="stage-desc">
+          出门在外，iPad + HomePort 就是把家里的 Mac mini 带在身边。基于 Apple 原生屏幕共享协议，60 帧真画面连声音一起带回来；妙控键盘一摊开，训练在跑、编译在跑。
         </p>
-        <p style="color:var(--muted)">
-          <strong>Suzhou Danchen Information Technology Co., Ltd</strong> (founded May 2025 in Kunshan, Suzhou, Jiangsu Province, China) is an independent software company focused on developing safe, ad-free, high-craft applications for Apple platforms (iOS &amp; iPadOS), spanning children's education and personal remote productivity.
+        <p class="stage-desc-en">
+          Take your home Mac mini wherever you go. HomePort streams your Mac over the native Apple Screen Sharing protocol at 60 fps with audio — with the Magic Keyboard attached, your iPad becomes a full Mac workstation.
         </p>
       </div>
 
-      <div class="card">
-        <h3>公司信息 · Corporate Information</h3>
-        <ul class="info-list">
-          <li>
-            <span class="label">企业全称 / Legal Name</span>
-            <span class="val">苏州澹宸信息科技有限公司<br>Suzhou Danchen Information Technology Co., Ltd</span>
-          </li>
-          <li>
-            <span class="label">办公地址 / Office Address</span>
-            <span class="val">江苏省苏州市昆山市张浦镇南港望江路187、189号<br>No. 187, 189 Wangjiang Road, Nangang, Zhangpu Town, Kunshan City, Suzhou, Jiangsu Province 215322, P.R. China</span>
-          </li>
-          <li>
-            <span class="label">官方联系邮箱 / Contact Email</span>
-            <span class="val"><a href="mailto:372167220@qq.com">372167220@qq.com</a></span>
-          </li>
-        </ul>
+      <div class="video-stage reveal">
+        <video controls playsinline preload="metadata" poster="assets/homeport-poster.jpg">
+          <source src="assets/homeport-keynote.mp4" type="video/mp4">
+          您的浏览器不支持 HTML5 视频播放。
+        </video>
+      </div>
+
+      <div class="bento">
+        <div class="bento-tile span-7 reveal">
+          <div class="bento-kicker"><em>60 fps</em> 原生 HEVC</div>
+          <div>
+            <div class="bento-title">Apple 原生屏幕共享协议</div>
+            <p class="bento-copy">基于 macOS 系统自带高性能屏幕共享，60 帧真画面与系统音频同步传输，无需在 Mac 上折腾第三方服务端。</p>
+          </div>
+        </div>
+        <div class="bento-tile span-5 reveal">
+          <div class="bento-kicker">端到端<em>加密</em></div>
+          <div>
+            <div class="bento-title">画面数据不落地</div>
+            <p class="bento-copy">所有桌面画面与键鼠输入均端到端加密传输，不经过第三方服务器明文存储，隐私完全属于你。</p>
+          </div>
+        </div>
+        <div class="bento-tile span-5 reveal">
+          <div class="bento-kicker">键鼠 · <em>Pencil</em></div>
+          <div>
+            <div class="bento-title">iPad 秒变 Mac 工作站</div>
+            <p class="bento-copy">妙控键盘全键位直通、触控板光标 1:1 映射、Apple Pencil 精准指针操作，开盖即用。</p>
+          </div>
+        </div>
+        <div class="bento-tile span-7 reveal">
+          <div class="bento-kicker">零配置<em>穿透</em></div>
+          <div>
+            <div class="bento-title">同一账号自动发现</div>
+            <p class="bento-copy">告别繁琐的公网端口映射与动态域名配置——无论在高铁、咖啡馆还是酒店，点开即连回家中桌面。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-row reveal">
+        <a class="btn-pill" href="homeport-beta/">免费参加 TestFlight 公测</a>
+        <a class="link-arrow" href="support/">查看技术支持与 FAQ</a>
+        <a class="link-arrow" href="privacy/">隐私政策</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WordPet: Light Alt Stage -->
+  <section id="wordpet" class="stage light-alt-band">
+    <div class="wrap">
+      <div class="stage-header reveal">
+        <div class="app-badge-row">
+          <img class="app-icon-sm" src="assets/wordpet-icon.png" alt="单词宠物 WordPet App Icon">
+          <div class="eyebrow">
+            单词宠物 · WordPet
+            <span>iOS / iPadOS</span>
+          </div>
+        </div>
+        <h2 class="stage-title grad-warm">背对一个词，<br>养大一只宠。</h2>
+        <p class="stage-desc">
+          专为小学三至六年级孩子打造的完全离线背单词 + 3D 宠物养成应用。全部词表、原创卡通配图与英美标准双音均内置于应用包内，无网络也能流畅学习，无广告、不弹窗。
+        </p>
+        <p class="stage-desc-en">
+          An offline-first English vocabulary app for elementary students featuring 3D pet companionship, curriculum-aligned wordbooks, bespoke illustrations, and dual UK/US audio — zero ads, optional encrypted sync.
+        </p>
+      </div>
+
+      <div class="video-stage reveal">
+        <video controls playsinline preload="metadata" poster="assets/wordpet-poster.jpg">
+          <source src="assets/wordpet-keynote.mp4" type="video/mp4">
+          您的浏览器不支持 HTML5 视频播放。
+        </video>
+      </div>
+
+      <div class="bento">
+        <div class="bento-tile span-6 reveal">
+          <div class="bento-kicker"><em>3D</em> 宠物养成</div>
+          <div>
+            <div class="bento-title">用好奇心驱动主动复习</div>
+            <p class="bento-copy">每记住一个单词就能赚取金币与粮食，喂养陪伴专属小宠物成长升级，把枯燥背词变成每日期待。</p>
+          </div>
+        </div>
+        <div class="bento-tile span-6 reveal">
+          <div class="bento-kicker">译林 <em>8 册</em>同步</div>
+          <div>
+            <div class="bento-title">原创配图 + 英美双音</div>
+            <p class="bento-copy">完整覆盖小学三上至六下共 8 册教材词表，逐词配备原创卡通配图与标准英音、美音朗读。</p>
+          </div>
+        </div>
+        <div class="bento-tile span-6 reveal">
+          <div class="bento-kicker"><em>100%</em> 离线可用</div>
+          <div>
+            <div class="bento-title">断网照常学，零流量消耗</div>
+            <p class="bento-copy">词表、插画与发音资源全量本地打包，坐飞机、回老家或开启飞行模式都能流畅背单词。</p>
+          </div>
+        </div>
+        <div class="bento-tile span-6 reveal">
+          <div class="bento-kicker"><em>零</em>广告零追踪</div>
+          <div>
+            <div class="bento-title">守护孩子的纯净屏幕</div>
+            <p class="bento-copy">不含任何广告与第三方追踪 SDK；支持可选的家长邮箱加密云同步，并支持随时一键注销账号。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-row reveal">
+        <a class="btn-pill" href="beta/">免费参加 TestFlight 公测</a>
+        <a class="link-arrow" href="support/">查看技术支持与 FAQ</a>
+        <a class="link-arrow" href="privacy/">隐私政策</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Corporate Info -->
+  <section id="about" class="stage light-band">
+    <div class="wrap-narrow">
+      <div class="about-head reveal">
+        <h2>关于苏州澹宸</h2>
+        <p>About Suzhou Danchen &amp; Corporate Information</p>
+      </div>
+
+      <div class="about-grid reveal">
+        <div class="about-prose">
+          <h3>企业简介 · Company Profile</h3>
+          <p>
+            <strong>苏州澹宸信息科技有限公司</strong>成立于 2025 年 5 月，位于江苏省苏州市昆山市。公司聚焦移动端软件设计，坚持“零广告、重体验、守隐私”的产品理念，产品覆盖儿童教育（单词宠物）与个人远程生产力（HomePort）两大方向。
+          </p>
+          <p class="en">
+            Suzhou Danchen Information Technology Co., Ltd (founded May 2025 in Kunshan, Suzhou, Jiangsu Province, China) is an independent software studio focused on developing safe, ad-free, high-craft applications for Apple platforms (iOS &amp; iPadOS).
+          </p>
+        </div>
+
+        <div class="about-meta">
+          <h3>企业信息 · Corporate Information</h3>
+          <ul class="meta-list">
+            <li>
+              <span class="meta-label">企业全称 / Legal Name</span>
+              <span class="meta-val">苏州澹宸信息科技有限公司<br>Suzhou Danchen Information Technology Co., Ltd</span>
+            </li>
+            <li>
+              <span class="meta-label">办公地址 / Office Address</span>
+              <span class="meta-val">江苏省苏州市昆山市张浦镇南港望江路187、189号<br>No. 187, 189 Wangjiang Road, Nangang, Zhangpu Town, Kunshan City, Suzhou, Jiangsu Province 215322, P.R. China</span>
+            </li>
+            <li>
+              <span class="meta-label">官方联系邮箱 / Contact Email</span>
+              <span class="meta-val"><a href="mailto:372167220@qq.com">372167220@qq.com</a></span>
+            </li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="foot-links">
-    <a href="/">首页 Home</a>
-    <a href="support/">技术支持 Support</a>
-    <a href="privacy/">隐私政策 Privacy Policy</a>
-    <a href="mailto:372167220@qq.com">联系我们 Contact</a>
+  <div class="foot-inner">
+    <div class="foot-top">
+      <span>© 2025–2026 苏州澹宸信息科技有限公司 · Suzhou Danchen Information Technology Co., Ltd. All rights reserved.</span>
+      <div class="foot-links">
+        <a href="/">首页 Home</a>
+        <a href="homeport-beta/">HomePort 公测</a>
+        <a href="beta/">单词宠物公测</a>
+        <a href="support/">技术支持 Support</a>
+        <a href="privacy/">隐私政策 Privacy Policy</a>
+        <a href="mailto:372167220@qq.com">联系我们 Contact</a>
+      </div>
+    </div>
+    <div>零广告 · 重体验 · 守隐私 — 专注打造高水准 Apple 平台应用。</div>
   </div>
-  <p>© 2025–2026 苏州澹宸信息科技有限公司 · Suzhou Danchen Information Technology Co., Ltd. All rights reserved.</p>
 </footer>
 
+<script>
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(el){ el.classList.add('is-visible'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add('is-visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function(el){ io.observe(el); });
+})();
+</script>
 </body>
 </html>
