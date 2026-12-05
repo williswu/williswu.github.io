@@ -154,6 +154,10 @@ a:hover{text-decoration:underline}
   background:linear-gradient(120deg,#ffffff 15%,#6cb4ff 55%,#2997ff 100%);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;
 }
+.grad-music{
+  background:linear-gradient(120deg,#1d1d1f 15%,#d92b5e 60%,#ff5c8a 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
 .grad-warm{
   background:linear-gradient(120deg,#1d1d1f 15%,#0071e3 65%,#5e5ce6 100%);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;
@@ -199,6 +203,9 @@ a:hover{text-decoration:underline}
 }
 .light-alt-band .bento-tile{
   background:#ffffff;
+}
+.light-band .bento-tile{
+  background:var(--bg-alt);
 }
 .span-7{grid-column:span 7}
 .span-5{grid-column:span 5}
@@ -318,8 +325,8 @@ footer{
     </div>
   </section>
 
-  <!-- One Music: Dark Rose Stage -->
-  <section id="onemusic" class="stage dark-band" style="background:radial-gradient(90% 60% at 50% 18%,#2a1622 0%,#000000 68%)">
+  <!-- One Music: Light Stage -->
+  <section id="onemusic" class="stage light-band">
     <div class="wrap">
       <div class="stage-header reveal">
         <div class="app-badge-row">
@@ -329,7 +336,7 @@ footer{
             <span>iPhone / iPad</span>
           </div>
         </div>
-        <h2 class="stage-title grad-blue">一个播放器，<br>所有音源。</h2>
+        <h2 class="stage-title grad-music">一个播放器，<br>所有音源。</h2>
         <p class="stage-desc">
           网易云、QQ、B 站、酷我、咪咕——多音源聚合检索，哪个能响播哪个，失败自动回退下一源。歌单广场、RSS 播客与各大榜单一站聚合，零广告、零会员墙。
         </p>
@@ -384,8 +391,8 @@ footer{
     </div>
   </section>
 
-  <!-- HomePort: Dark Pro Stage -->
-  <section id="homeport" class="stage dark-band">
+  <!-- HomePort: Light Alt Stage -->
+  <section id="homeport" class="stage light-alt-band">
     <div class="wrap">
       <div class="stage-header reveal">
         <div class="app-badge-row">
@@ -395,7 +402,7 @@ footer{
             <span>iPhone / iPad</span>
           </div>
         </div>
-        <h2 class="stage-title grad-blue">iPad 是壳，Mac 是核。<br>掀开盖，就回家。</h2>
+        <h2 class="stage-title grad-warm">iPad 是壳，Mac 是核。<br>掀开盖，就回家。</h2>
         <p class="stage-desc">
           出门在外，iPad + HomePort 就是把家里的 Mac mini 带在身边。基于 Apple 原生屏幕共享协议，60 帧真画面连声音一起带回来；妙控键盘一摊开，训练在跑、编译在跑。
         </p>
@@ -450,8 +457,8 @@ footer{
     </div>
   </section>
 
-  <!-- WordPet: Light Alt Stage -->
-  <section id="wordpet" class="stage light-alt-band">
+  <!-- WordPet: Light Stage -->
+  <section id="wordpet" class="stage light-band">
     <div class="wrap">
       <div class="stage-header reveal">
         <div class="app-badge-row">
@@ -517,7 +524,7 @@ footer{
   </section>
 
   <!-- About & Corporate Info -->
-  <section id="about" class="stage light-band">
+  <section id="about" class="stage light-alt-band">
     <div class="wrap-narrow">
       <div class="about-head reveal">
         <h2>关于苏州澹宸</h2>
