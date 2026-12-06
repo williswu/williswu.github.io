@@ -3,53 +3,255 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>单词宠物 · 隐私政策 | 苏州澹宸信息科技有限公司</title>
+<title>隐私政策 · Privacy Policy | 苏州澹宸信息科技有限公司</title>
+<meta name="description" content="苏州澹宸信息科技有限公司旗下 One Music、HomePort、单词宠物（WordPet）隐私政策说明。">
 <link rel="icon" href="/assets/danchen-mark.png" type="image/png">
 <style>
-body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;max-width:740px;margin:0 auto;padding:32px 20px 56px;color:#1d1d1f;line-height:1.8;background:#fff}
-.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;padding-bottom:14px;margin-bottom:28px;font-size:14px}
-.top a{color:#0071e3;text-decoration:none}
-h1{font-size:26px;margin-bottom:6px}
-h2{font-size:18px;margin-top:28px;margin-bottom:8px}
-p,li{font-size:15px}
-ul{padding-left:20px}
-li{margin-bottom:8px}
-.en{color:#555;font-size:14px;margin-top:40px;border-top:1px solid #eee;padding-top:24px}
+:root{
+  --ink:#1d1d1f;--muted:#6e6e73;--accent:#0071e3;--line:#e5e5ea;--soft:#fbfbfd;
+}
+*{box-sizing:border-box}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB",sans-serif;
+  max-width:780px;margin:0 auto;padding:32px 20px 56px;color:var(--ink);line-height:1.8;background:#fff;
+  -webkit-font-smoothing:antialiased;
+}
+.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;padding-bottom:14px;margin-bottom:28px;font-size:14px;gap:12px;flex-wrap:wrap}
+.top a{color:var(--accent);text-decoration:none}
+.top a:hover{text-decoration:underline}
+h1{font-size:28px;letter-spacing:-.02em;margin-bottom:8px}
+.intro{font-size:15px;color:#3a3a3c;margin-bottom:22px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.tabs{
+  display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 28px;padding-bottom:18px;border-bottom:1px solid #f0f0f5;
+}
+.tab-pill{
+  display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;
+  font-size:14px;font-weight:500;color:var(--ink);background:#f5f5f7;border:1px solid transparent;
+  transition:background .15s ease,color .15s ease;
+}
+.tab-pill:hover{background:#ebebf0;text-decoration:none}
+.tab-pill.active{background:var(--accent);color:#fff}
+
+.product-privacy{
+  margin-bottom:40px;padding-bottom:32px;border-bottom:1px solid #f0f0f5;scroll-margin-top:20px;
+}
+.product-privacy[hidden]{display:none}
+.product-head{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  margin-bottom:16px;
+}
+.product-id{display:flex;align-items:center;gap:12px}
+.product-icon{width:36px;height:36px;border-radius:9px;object-fit:cover;box-shadow:0 3px 10px rgba(0,0,0,.12)}
+.product-head h2{font-size:20px;font-weight:700;margin:0;letter-spacing:-.01em}
+.product-sub{font-size:12.5px;color:var(--muted)}
+.quick-links{display:flex;gap:14px;flex-wrap:wrap;font-size:13.5px;font-weight:500}
+
+.product-privacy h3{font-size:17px;margin:22px 0 8px}
+.product-privacy p,.product-privacy li{font-size:15px}
+.product-privacy ul{padding-left:20px;margin:8px 0}
+.product-privacy li{margin-bottom:8px}
+.summary-box{
+  background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:12px 0 18px;
+}
+.en{color:#555;font-size:14px;margin-top:24px;border-top:1px solid #f0f0f5;padding-top:18px}
+.en h3{font-size:16px;color:var(--ink);margin:0 0 8px}
+.en p{font-size:14px}
+
+.contact-block{margin-top:12px}
+.contact-block h2{font-size:18px;margin:0 0 8px}
+.contact-block p{font-size:15px}
 footer{margin-top:44px;padding-top:20px;border-top:1px solid #eee;color:#86868b;font-size:13px}
 </style>
 </head>
 <body>
 <div class="top">
   <a href="/">← 返回苏州澹宸信息科技有限公司官网</a>
-  <a href="/support/">技术支持 Support</a>
+  <a id="top-support-link" href="/support/">技术支持 Support</a>
 </div>
 
 <h1>隐私政策 · Privacy Policy</h1>
-<p style="color:#6e6e73">适用应用：单词宠物 (WordPet) · 生效日期：2026-11-27</p>
+<p class="intro">苏州澹宸信息科技有限公司旗下 <strong>One Music</strong>、<strong>HomePort</strong> 与 <strong>单词宠物（WordPet）</strong> 的隐私政策说明如下。三款产品均坚持「零广告、不追踪、最小化数据收集」原则。</p>
 
-<h2>一句话版本</h2>
-<p><strong>单词宠物支持完全离线、免登录使用，不追踪、不共享任何个人信息。</strong>孩子的档案、宠物、学习进度保存在设备本地；如果您主动选择绑定邮箱，学习进度可同步到我们的服务器用于换设备恢复，随时可在 App 内一键注销账号并永久清除云端数据。</p>
+<nav class="tabs" aria-label="按产品查看隐私政策">
+  <a class="tab-pill active" data-filter="all" href="#all">全部产品</a>
+  <a class="tab-pill" data-filter="onemusic" href="#onemusic">One Music</a>
+  <a class="tab-pill" data-filter="homeport" href="#homeport">HomePort</a>
+  <a class="tab-pill" data-filter="wordpet" href="#wordpet">单词宠物</a>
+</nav>
 
-<h2>详细说明</h2>
-<ul>
-<li><strong>不绑定邮箱时：</strong>什么都不收集。应用无需注册登录，没有服务器记录，没有分析统计，没有广告，没有第三方 SDK，所有学习功能完全离线可用。</li>
-<li><strong>可选的多设备同步：</strong>家长可自愿选择绑定一个邮箱，用于把学习进度备份到服务器、在另一台设备登录同一邮箱恢复。绑定时我们仅收集<strong>邮箱地址</strong>（用于识别账号）与<strong>学习进度数据</strong>（孩子昵称、宠物、单词进度、积分、打卡记录）。邮箱仅用于实现同步功能（App Functionality），绝不用于跨应用追踪，绝不出售或共享给第三方。</li>
-<li><strong>随时一键注销账号：</strong>在 App 内「☁️ 邮箱同步 → 🗑️ 注销账号并删除云端数据」可永久删除云端账号、密码与全部云端同步备份，不可恢复；本机离线进度保留，之后仍可继续离线使用。</li>
-<li><strong>数据存储位置：</strong>本机数据保存在设备本地沙盒存储（卸载应用会清除）；云端同步数据保存在我们自有服务器，仅用于为您提供同步恢复服务。</li>
-<li><strong>学习内容来源：</strong>词表、配图、英美双音发音均为应用内置素材，随应用一起打包，使用时不需要联网。</li>
-<li><strong>儿童隐私保护：</strong>应用面向儿童。我们不采集儿童个人信息；可选同步邮箱由家长自愿提供，仅用于多设备同步。</li>
-<li><strong>系统权限：</strong>应用不申请相机、麦克风、定位、通讯录、相册等任何敏感系统权限。</li>
-</ul>
+<section id="onemusic" class="product-privacy" data-product="onemusic">
+  <div class="product-head">
+    <div class="product-id">
+      <img class="product-icon" src="/assets/onemusic-icon.png" alt="One Music">
+      <div>
+        <h2>One Music · 多音源音乐播放器</h2>
+        <div class="product-sub">适用应用：One Music · 生效日期：2026-12-07</div>
+      </div>
+    </div>
+    <div class="quick-links">
+      <a href="/support/#onemusic">查看技术支持与 FAQ →</a>
+    </div>
+  </div>
 
-<h2>联系我们</h2>
-<p>运营主体：<strong>苏州澹宸信息科技有限公司（Suzhou Danchen Information Technology Co., Ltd）</strong><br>
-隐私联系邮箱：<strong><a href="mailto:372167220@qq.com">372167220@qq.com</a></strong></p>
+  <div class="summary-box">
+    <h3>一句话版本</h3>
+    <p><strong>One Music 无需强制注册账号、零广告、零追踪，播放队列、收藏与缓存歌曲均保存在你的设备本地。</strong></p>
+  </div>
 
-<div class="en">
-<h2>English Summary</h2>
-<p>WordPet (developed by <strong>Suzhou Danchen Information Technology Co., Ltd</strong>) works fully offline with no account required. If a parent optionally links an email address for multi-device progress sync, we collect only that email address and the synced learning progress — used solely for this app functionality, never for tracking, and never sold or shared with third parties. Users can permanently delete their account and all cloud data directly in-app at any time (local offline progress remains intact). WordPet contains no ads, no third-party analytics/tracking SDKs, and requests no sensitive system permissions. For privacy inquiries, contact <a href="mailto:372167220@qq.com">372167220@qq.com</a>.</p>
+  <h3>详细说明</h3>
+  <ul>
+    <li><strong>账号与登录：</strong>应用本身不强制注册或登录；如你主动配置可选的同步或音源账号，相关凭据由你自行提供并仅用于实现对应功能。</li>
+    <li><strong>联网与数据流向：</strong>应用主要直连第三方音源及公开接口以获取音频流、专辑封面与歌词；网页版提供必要的文件链接中转服务以保障播放体验，不会建立用户画像或出售数据。</li>
+    <li><strong>本地存储：</strong>播放队列、收藏、播放历史、应用设置及离线下载/缓存的音频文件均保存在你的设备本地存储或应用沙盒内。</li>
+    <li><strong>广告与第三方 SDK：</strong>完全无广告，未集成任何广告联盟、行为分析、崩溃上报或跨应用追踪（IDFA）SDK。</li>
+    <li><strong>系统权限与后台模式：</strong>不申请相机、麦克风、定位、通讯录、相册等敏感隐私权限；iOS 版仅声明后台音频播放模式（用于锁屏及切后台继续听歌）与标准豁免加密。</li>
+    <li><strong>数据删除方式：</strong>iOS / Android 端可通过卸载应用或清理系统存储彻底移除全部本地数据；网页版可通过清除浏览器站点数据删除。</li>
+  </ul>
+
+  <div class="en">
+    <h3>English Summary</h3>
+    <p>One Music (developed by <strong>Suzhou Danchen Information Technology Co., Ltd</strong>) does not require account registration and contains no advertising, analytics, or cross-app tracking SDKs. Playback queues, favorites, listening history, settings, and offline cached audio are stored locally on your device, while network requests connect to music sources and public APIs (with lightweight link handling on the web version). On iOS, the app declares only background audio playback and standard exempt encryption, and does not request camera, microphone, location, contacts, or photo permissions. You can remove all local data at any time by uninstalling the app or clearing your browser's site data.</p>
+  </div>
+</section>
+
+<section id="homeport" class="product-privacy" data-product="homeport">
+  <div class="product-head">
+    <div class="product-id">
+      <img class="product-icon" src="/assets/homeport-icon.png" alt="HomePort">
+      <div>
+        <h2>HomePort · 随身远程 Mac 桌面</h2>
+        <div class="product-sub">适用应用：HomePort · 生效日期：2026-12-07</div>
+      </div>
+    </div>
+    <div class="quick-links">
+      <a href="/support/#homeport">查看技术支持与 FAQ →</a>
+    </div>
+  </div>
+
+  <div class="summary-box">
+    <h3>一句话版本</h3>
+    <p><strong>HomePort 无自建账号、零广告、零追踪；远程桌面画面、音频与键鼠输入均在你的设备间直接传输，不经本公司服务器中转或落地存储。</strong></p>
+  </div>
+
+  <h3>详细说明</h3>
+  <ul>
+    <li><strong>账号与登录：</strong>无自建账号或注册登录体系，无需提供手机号或邮箱；支持在同一 Apple ID 下通过 Apple 系统 iCloud 键值存储同步主机配置。</li>
+    <li><strong>联网与远程会话数据流向：</strong>应用通过本地网络或你主动指定的主机地址直连目标电脑（支持 RFB/VNC、SSH/SFTP 等协议），不经过本公司中继服务器；远程桌面画面、音频及键鼠输入均不在服务端或本地落地存储，且仅使用系统标准加密。</li>
+    <li><strong>本地存储与安全保护：</strong>你在设备本地添加的电脑列表与连接配置保存于设备本地，登录凭据与 SSH 密钥通过系统钥匙串（Keychain）安全存储；iOS 端支持使用 Face ID 保护已保存电脑的私密性。</li>
+    <li><strong>广告与第三方 SDK：</strong>零广告，未集成任何第三方统计、分析或广告追踪 SDK。</li>
+    <li><strong>系统权限声明：</strong>
+      <ul>
+        <li><strong>本地网络与 Bonjour 服务发现：</strong>仅用于发现并连接局域网内的电脑（<code>_rfb._tcp</code>、<code>_ssh._tcp</code>、<code>_sftp-ssh._tcp</code>、<code>_device-info._tcp</code>）。</li>
+        <li><strong>Face ID（iOS）：</strong>仅用于在本机解锁并保护已保存电脑的隐私，生物特征数据由系统安全隔区处理，应用无法获取。</li>
+        <li><strong>iCloud 键值同步：</strong>仅用于在你自己的 Apple ID 设备间同步配置。</li>
+      </ul>
+    </li>
+    <li><strong>数据清除方式：</strong>因无自建账号，无需注销；你可随时在应用内删除已保存的电脑与凭据，或直接卸载应用以彻底清除全部本地数据。</li>
+  </ul>
+
+  <div class="en">
+    <h3>English Summary</h3>
+    <p>HomePort (developed by <strong>Suzhou Danchen Information Technology Co., Ltd</strong>) requires no proprietary account and collects no personal data. All remote screen sharing, audio, and keyboard/mouse input streams travel directly between your devices over standard encrypted protocols without passing through or being stored on our servers. Saved computer profiles and credentials are stored locally on your device (including the system Keychain, optionally protected by Face ID on iOS), with optional Apple iCloud key-value sync under your Apple ID. Local Network and Bonjour permissions are used solely to discover and connect to your computers. HomePort contains zero ads and zero third-party analytics or tracking SDKs.</p>
+  </div>
+</section>
+
+<section id="wordpet" class="product-privacy" data-product="wordpet">
+  <div class="product-head">
+    <div class="product-id">
+      <img class="product-icon" src="/assets/wordpet-icon.png" alt="单词宠物 WordPet">
+      <div>
+        <h2>单词宠物 · WordPet</h2>
+        <div class="product-sub">适用应用：单词宠物 (WordPet) · 生效日期：2026-11-27</div>
+      </div>
+    </div>
+    <div class="quick-links">
+      <a href="/support/#wordpet">查看技术支持与 FAQ →</a>
+    </div>
+  </div>
+
+  <div class="summary-box">
+    <h3>一句话版本</h3>
+    <p><strong>单词宠物支持完全离线、免登录使用，不追踪、不共享任何个人信息。</strong>孩子的档案、宠物、学习进度保存在设备本地；如果您主动选择绑定邮箱，学习进度可同步到我们的服务器用于换设备恢复，随时可在 App 内一键注销账号并永久清除云端数据。</p>
+  </div>
+
+  <h3>详细说明</h3>
+  <ul>
+    <li><strong>不绑定邮箱时：</strong>什么都不收集。应用无需注册登录，没有服务器记录，没有分析统计，没有广告，没有第三方 SDK，所有学习功能完全离线可用。</li>
+    <li><strong>可选的多设备同步：</strong>家长可自愿选择绑定一个邮箱，用于把学习进度备份到服务器、在另一台设备登录同一邮箱恢复。绑定时我们仅收集<strong>邮箱地址</strong>（用于识别账号）与<strong>学习进度数据</strong>（孩子昵称、宠物、单词进度、积分、打卡记录）。邮箱仅用于实现同步功能（App Functionality），绝不用于跨应用追踪，绝不出售或共享给第三方。</li>
+    <li><strong>随时一键注销账号：</strong>在 App 内「☁️ 邮箱同步 → 🗑️ 注销账号并删除云端数据」可永久删除云端账号、密码与全部云端同步备份，不可恢复；本机离线进度保留，之后仍可继续离线使用。</li>
+    <li><strong>数据存储位置：</strong>本机数据保存在设备本地沙盒存储（卸载应用会清除）；云端同步数据保存在我们自有服务器，仅用于为您提供同步恢复服务。</li>
+    <li><strong>学习内容来源：</strong>词表、配图、英美双音发音均为应用内置素材，随应用一起打包，使用时不需要联网。</li>
+    <li><strong>儿童隐私保护：</strong>应用面向儿童。我们不采集儿童个人信息；可选同步邮箱由家长自愿提供，仅用于多设备同步。</li>
+    <li><strong>系统权限：</strong>应用不申请相机、麦克风、定位、通讯录、相册等任何敏感系统权限。</li>
+  </ul>
+
+  <div class="en">
+    <h3>English Summary</h3>
+    <p>WordPet (developed by <strong>Suzhou Danchen Information Technology Co., Ltd</strong>) works fully offline with no account required. If a parent optionally links an email address for multi-device progress sync, we collect only that email address and the synced learning progress — used solely for this app functionality, never for tracking, and never sold or shared with third parties. Users can permanently delete their account and all cloud data directly in-app at any time (local offline progress remains intact). WordPet contains no ads, no third-party analytics/tracking SDKs, and requests no sensitive system permissions. For privacy inquiries, contact <a href="mailto:372167220@qq.com">372167220@qq.com</a>.</p>
+  </div>
+</section>
+
+<div class="contact-block">
+  <h2>联系我们 · Contact Us</h2>
+  <p>运营主体：<strong>苏州澹宸信息科技有限公司（Suzhou Danchen Information Technology Co., Ltd）</strong><br>
+  隐私联系邮箱：<strong><a href="mailto:372167220@qq.com">372167220@qq.com</a></strong></p>
 </div>
 
 <footer>© 2025–2026 苏州澹宸信息科技有限公司 · Suzhou Danchen Information Technology Co., Ltd</footer>
+
+<script>
+(function(){
+  var DEFAULT_TITLE = '隐私政策 · Privacy Policy | 苏州澹宸信息科技有限公司';
+  var PRODUCT_TITLES = {
+    onemusic: 'One Music · 隐私政策 | 苏州澹宸信息科技有限公司',
+    homeport: 'HomePort · 隐私政策 | 苏州澹宸信息科技有限公司',
+    wordpet: '单词宠物 · 隐私政策 | 苏州澹宸信息科技有限公司'
+  };
+  var tabs = document.querySelectorAll('.tab-pill');
+  var sections = document.querySelectorAll('.product-privacy');
+  var topSupport = document.getElementById('top-support-link');
+
+  function applyFilter(raw){
+    var key = (raw || '').replace(/^#/, '').toLowerCase();
+    var isProduct = Object.prototype.hasOwnProperty.call(PRODUCT_TITLES, key);
+    var activeKey = isProduct ? key : 'all';
+
+    tabs.forEach(function(tab){
+      tab.classList.toggle('active', tab.getAttribute('data-filter') === activeKey);
+    });
+
+    sections.forEach(function(sec){
+      var prod = sec.getAttribute('data-product');
+      sec.hidden = isProduct && prod !== key;
+    });
+
+    if(topSupport){
+      topSupport.setAttribute('href', isProduct ? '/support/#' + key : '/support/');
+    }
+    document.title = isProduct ? PRODUCT_TITLES[key] : DEFAULT_TITLE;
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(e){
+      e.preventDefault();
+      var filter = tab.getAttribute('data-filter');
+      var nextHash = filter === 'all' ? '#all' : '#' + filter;
+      if(location.hash !== nextHash){
+        history.replaceState(null, '', nextHash);
+      }
+      applyFilter(filter);
+    });
+  });
+
+  window.addEventListener('hashchange', function(){
+    applyFilter(location.hash);
+  });
+
+  applyFilter(location.hash);
+})();
+</script>
 </body>
 </html>
