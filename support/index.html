@@ -3,20 +3,56 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>单词宠物 · 技术支持 | 苏州澹宸信息科技有限公司</title>
+<title>技术支持与常见问题 · Support | 苏州澹宸信息科技有限公司</title>
+<meta name="description" content="苏州澹宸信息科技有限公司技术支持与常见问题中心：One Music、HomePort、单词宠物（WordPet）使用帮助与 FAQ。">
 <link rel="icon" href="/assets/danchen-mark.png" type="image/png">
 <style>
-body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;max-width:740px;margin:0 auto;padding:32px 20px 56px;color:#1d1d1f;line-height:1.8;background:#fff}
-.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;padding-bottom:14px;margin-bottom:28px;font-size:14px}
-.top a{color:#0071e3;text-decoration:none}
-h1{font-size:26px;margin-bottom:6px}
-h2{font-size:18px;margin-top:28px;margin-bottom:10px}
-p,li{font-size:15px}
-details{border:1px solid #e5e5ea;border-radius:12px;padding:14px 18px;margin:10px 0;background:#fbfbfd}
+:root{
+  --ink:#1d1d1f;--muted:#6e6e73;--accent:#0071e3;--line:#e5e5ea;--soft:#fbfbfd;
+}
+*{box-sizing:border-box}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB",sans-serif;
+  max-width:780px;margin:0 auto;padding:32px 20px 56px;color:var(--ink);line-height:1.8;background:#fff;
+  -webkit-font-smoothing:antialiased;
+}
+.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;padding-bottom:14px;margin-bottom:28px;font-size:14px;gap:12px;flex-wrap:wrap}
+.top a{color:var(--accent);text-decoration:none}
+.top a:hover{text-decoration:underline}
+h1{font-size:28px;letter-spacing:-.02em;margin-bottom:8px}
+.intro{font-size:15px;color:#3a3a3c;margin-bottom:22px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.tabs{
+  display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 28px;padding-bottom:18px;border-bottom:1px solid #f0f0f5;
+}
+.tab-pill{
+  display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;
+  font-size:14px;font-weight:500;color:var(--ink);background:#f5f5f7;border:1px solid transparent;
+  transition:background .15s ease,color .15s ease,border-color .15s ease;
+}
+.tab-pill:hover{background:#ebebf0;text-decoration:none}
+.tab-pill.active{background:var(--accent);color:#fff}
+
+.product-faq{margin-bottom:36px;scroll-margin-top:20px}
+.product-faq[hidden]{display:none}
+.product-head{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  margin-bottom:14px;
+}
+.product-id{display:flex;align-items:center;gap:12px}
+.product-icon{width:36px;height:36px;border-radius:9px;object-fit:cover;box-shadow:0 3px 10px rgba(0,0,0,.12)}
+.product-head h2{font-size:20px;font-weight:700;margin:0;letter-spacing:-.01em}
+.product-sub{font-size:12.5px;color:var(--muted)}
+.quick-links{display:flex;gap:14px;flex-wrap:wrap;font-size:13.5px;font-weight:500}
+
+details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0;background:var(--soft)}
 summary{font-weight:600;cursor:pointer;font-size:15px}
-details p{margin:10px 0 2px;color:#3a3a3c}
-a{color:#0071e3}
+details p{margin:10px 0 2px;color:#3a3a3c;font-size:15px}
+
 .en{color:#555;font-size:14px;margin-top:36px;border-top:1px solid #eee;padding-top:22px}
+.en h2{font-size:18px;color:var(--ink);margin:0 0 10px}
 footer{margin-top:44px;padding-top:20px;border-top:1px solid #eee;color:#86868b;font-size:13px}
 </style>
 </head>
@@ -27,46 +63,210 @@ footer{margin-top:44px;padding-top:20px;border-top:1px solid #eee;color:#86868b;
 </div>
 
 <h1>技术支持 · Support</h1>
-<p>「单词宠物 (WordPet)」使用中的常见问题解答如下。如需人工协助，请发邮件至：<strong><a href="mailto:372167220@qq.com">372167220@qq.com</a></strong>（App 内「意见反馈 · 关于」也可一键发送）。</p>
+<p class="intro">苏州澹宸信息科技有限公司旗下 <strong>One Music</strong>、<strong>HomePort</strong> 与 <strong>单词宠物（WordPet）</strong> 的常见问题解答如下。如需人工协助，请发邮件至：<strong><a href="mailto:372167220@qq.com">372167220@qq.com</a></strong>。</p>
 
-<h2>常见问题 · FAQ</h2>
+<nav class="tabs" aria-label="按产品筛选常见问题">
+  <a class="tab-pill active" data-filter="all" href="#all">全部产品</a>
+  <a class="tab-pill" data-filter="onemusic" href="#onemusic">One Music</a>
+  <a class="tab-pill" data-filter="homeport" href="#homeport">HomePort</a>
+  <a class="tab-pill" data-filter="wordpet" href="#wordpet">单词宠物</a>
+</nav>
 
-<details open>
-<summary>需要联网吗？会消耗流量吗？</summary>
-<p>完全不需要。全部词表、卡通配图与英美双音发音都已打包在应用内，飞机上、车里或没有 Wi-Fi 的环境都能完整使用，零流量消耗。</p>
-</details>
+<section id="onemusic" class="product-faq" data-product="onemusic">
+  <div class="product-head">
+    <div class="product-id">
+      <img class="product-icon" src="/assets/onemusic-icon.png" alt="One Music">
+      <div>
+        <h2>One Music · 多音源音乐播放器</h2>
+        <div class="product-sub">iPhone / iPad · 网页版</div>
+      </div>
+    </div>
+    <div class="quick-links">
+      <a href="/onemusic-beta/">TestFlight 公测指南 →</a>
+      <a href="https://otter-music.pages.dev/" target="_blank" rel="noopener">在线试听网页版 →</a>
+    </div>
+  </div>
 
-<details>
-<summary>换手机或换 iPad 后，学习进度会丢吗？</summary>
-<p>不会。在首页点击「☁️ 绑定邮箱」注册并登录家长邮箱后，全家孩子的学习进度会自动备份；在新设备登录同一邮箱即可完整恢复。不绑定邮箱也能正常学习，进度保存在本机本地。</p>
-</details>
+  <details>
+    <summary>需要注册账号或开通会员吗？</summary>
+    <p>不需要。打开应用即可搜索和播放音乐，公测期间全部功能免费，零广告、零会员墙、无弹窗。</p>
+  </details>
 
-<details>
-<summary>多台设备同时学习，进度会互相覆盖吗？</summary>
-<p>不会。系统按孩子档案逐个合并：两台设备各自学习不同孩子互不影响；同一个孩子两边都学过时，自动以最新学习记录为准。</p>
-</details>
+  <details>
+    <summary>多音源聚合和自动回退是怎么工作的？</summary>
+    <p>聚合网易云、QQ、B 站、酷我、咪咕等 13 路音源同时检索；播放失败时会自动切换下一可用音源，播放队列与喜欢状态同步保持。</p>
+  </details>
 
-<details>
-<summary>如何注销账号并删除云端数据？</summary>
-<p>点击首页「☁️ 已绑定邮箱」→ 选择「🗑️ 注销账号并删除云端数据」并确认，云端账号、密码及全部云端同步记录将被永久删除且不可恢复。本机离线进度仍会保留。</p>
-</details>
+  <details>
+    <summary>支持哪些平台和设备？</summary>
+    <p>支持 iOS / iPadOS 16.0 及以上的 iPhone 与 iPad，通过 TestFlight 公测安装；同时提供在线网页版试听。</p>
+  </details>
 
-<details>
-<summary>应用有广告吗？会收集孩子信息吗？</summary>
-<p>完全无广告、无弹窗、无第三方追踪 SDK。不绑定邮箱时不收集任何数据；绑定邮箱仅用于同步进度。详情请参阅<a href="/privacy/">隐私政策</a>。</p>
-</details>
+  <details>
+    <summary>支持无损下载、歌单导入和播客吗？</summary>
+    <p>支持选择音质下载（含 FLAC 无损），歌词与封面直接写入音频文件标签；支持网易云歌单导入、RSS 播客订阅与 Billboard、金曲奖等榜单浏览。</p>
+  </details>
 
-<details>
-<summary>包含哪些词书？如何恢复购买？</summary>
-<p>覆盖译林版小学英语三年级上册至六年级下册共 8 册词书。公测阶段全部词书免费体验；正式版如需在更换设备后恢复已购权限，请进入「设置 → 恢复购买」。</p>
-</details>
+  <details>
+    <summary>锁屏控制和车机蓝牙歌词无法显示怎么办？</summary>
+    <p>锁屏切歌与车载蓝牙歌词依赖系统原生 MediaSession 媒体会话通道；请确认允许后台播放、蓝牙连接正常，且车载主机支持蓝牙 AVRCP 曲目信息显示。</p>
+  </details>
+
+  <details>
+    <summary>如何安装或更新 TestFlight 公测版？</summary>
+    <p>先在 App Store 安装 Apple 官方 TestFlight，再通过 <a href="/onemusic-beta/">One Music 公测页面</a>加入公测；后续新版本可直接在 TestFlight 内一键更新。</p>
+  </details>
+</section>
+
+<section id="homeport" class="product-faq" data-product="homeport">
+  <div class="product-head">
+    <div class="product-id">
+      <img class="product-icon" src="/assets/homeport-icon.png" alt="HomePort">
+      <div>
+        <h2>HomePort · 随身远程 Mac 桌面</h2>
+        <div class="product-sub">iPhone / iPad → macOS</div>
+      </div>
+    </div>
+    <div class="quick-links">
+      <a href="/homeport-beta/">TestFlight 公测指南 →</a>
+    </div>
+  </div>
+
+  <details>
+    <summary>Mac 端需要安装额外的第三方服务端软件吗？</summary>
+    <p>不需要。HomePort 直连 macOS 自带的 Apple 原生屏幕共享高性能协议；只需在 Mac「系统设置 → 通用 → 共享」中开启「屏幕共享」即可。</p>
+  </details>
+
+  <details>
+    <summary>需要收费或注册账号吗？</summary>
+    <p>TestFlight 公测期间完全免费，无广告无付费墙；正式版本计划采用免费客户端 + 可选中继订阅模式。</p>
+  </details>
+
+  <details>
+    <summary>支持哪些设备和外设？</summary>
+    <p>被控端支持 macOS 的 Mac（mini / Studio / MacBook 等均可）；控制端支持 iPhone / iPad，推荐 iPad 搭配妙控键盘、触控板或 Apple Pencil 获得完整工作站体验。</p>
+  </details>
+
+  <details>
+    <summary>画质、帧率和声音表现如何？</summary>
+    <p>走 Apple 原生 High Performance 协议，局域网内可实现 60fps HEVC 画面与系统音频同步传输；跨网体验取决于两端网络带宽与稳定性。</p>
+  </details>
+
+  <details>
+    <summary>出门在外（跨网）如何连接家中的 Mac？</summary>
+    <p>支持同一账号自动发现与穿透连接，无需繁琐的公网端口映射或动态域名配置；请确保家中 Mac 处于开机联网状态。</p>
+  </details>
+
+  <details>
+    <summary>远程画面和操作数据安全吗？</summary>
+    <p>桌面画面与键鼠输入均端到端加密传输，不经过第三方服务器明文落地存储。</p>
+  </details>
+</section>
+
+<section id="wordpet" class="product-faq" data-product="wordpet">
+  <div class="product-head">
+    <div class="product-id">
+      <img class="product-icon" src="/assets/wordpet-icon.png" alt="单词宠物 WordPet">
+      <div>
+        <h2>单词宠物 · WordPet</h2>
+        <div class="product-sub">iOS / iPadOS · App 内「意见反馈 · 关于」也可一键发送邮件</div>
+      </div>
+    </div>
+    <div class="quick-links">
+      <a href="/beta/">TestFlight 公测指南 →</a>
+    </div>
+  </div>
+
+  <details>
+    <summary>需要联网吗？会消耗流量吗？</summary>
+    <p>完全不需要。全部词表、卡通配图与英美双音发音都已打包在应用内，飞机上、车里或没有 Wi-Fi 的环境都能完整使用，零流量消耗。</p>
+  </details>
+
+  <details>
+    <summary>换手机或换 iPad 后，学习进度会丢吗？</summary>
+    <p>不会。在首页点击「☁️ 绑定邮箱」注册并登录家长邮箱后，全家孩子的学习进度会自动备份；在新设备登录同一邮箱即可完整恢复。不绑定邮箱也能正常学习，进度保存在本机本地。</p>
+  </details>
+
+  <details>
+    <summary>多台设备同时学习，进度会互相覆盖吗？</summary>
+    <p>不会。系统按孩子档案逐个合并：两台设备各自学习不同孩子互不影响；同一个孩子两边都学过时，自动以最新学习记录为准。</p>
+  </details>
+
+  <details>
+    <summary>如何注销账号并删除云端数据？</summary>
+    <p>点击首页「☁️ 已绑定邮箱」→ 选择「🗑️ 注销账号并删除云端数据」并确认，云端账号、密码及全部云端同步记录将被永久删除且不可恢复。本机离线进度仍会保留。</p>
+  </details>
+
+  <details>
+    <summary>应用有广告吗？会收集孩子信息吗？</summary>
+    <p>完全无广告、无弹窗、无第三方追踪 SDK。不绑定邮箱时不收集任何数据；绑定邮箱仅用于同步进度。详情请参阅<a href="/privacy/">隐私政策</a>。</p>
+  </details>
+
+  <details>
+    <summary>包含哪些词书？如何恢复购买？</summary>
+    <p>覆盖译林版小学英语三年级上册至六年级下册共 8 册词书。公测阶段全部词书免费体验；正式版如需在更换设备后恢复已购权限，请进入「设置 → 恢复购买」。</p>
+  </details>
+</section>
 
 <div class="en">
-<h2>English Support</h2>
-<p>For technical support, feedback, account inquiries, or purchase restoration assistance for <strong>WordPet (单词宠物)</strong>, please email <strong><a href="mailto:372167220@qq.com">372167220@qq.com</a></strong>. We typically respond within 1–2 business days.<br>
-Developer: <strong>Suzhou Danchen Information Technology Co., Ltd</strong> (苏州澹宸信息科技有限公司).</p>
+  <h2>English Support</h2>
+  <p>For technical support, bug reports, feedback, account inquiries, or purchase restoration assistance across <strong>One Music</strong>, <strong>HomePort</strong>, and <strong>WordPet (单词宠物)</strong>, please email <strong><a href="mailto:372167220@qq.com">372167220@qq.com</a></strong>. We typically respond within 1–2 business days.<br>
+  Developer: <strong>Suzhou Danchen Information Technology Co., Ltd</strong> (苏州澹宸信息科技有限公司).</p>
 </div>
 
 <footer>© 2025–2026 苏州澹宸信息科技有限公司 · Suzhou Danchen Information Technology Co., Ltd</footer>
+
+<script>
+(function(){
+  var DEFAULT_TITLE = '技术支持与常见问题 · Support | 苏州澹宸信息科技有限公司';
+  var PRODUCT_TITLES = {
+    onemusic: 'One Music · 技术支持 | 苏州澹宸信息科技有限公司',
+    homeport: 'HomePort · 技术支持 | 苏州澹宸信息科技有限公司',
+    wordpet: '单词宠物 · 技术支持 | 苏州澹宸信息科技有限公司'
+  };
+  var tabs = document.querySelectorAll('.tab-pill');
+  var sections = document.querySelectorAll('.product-faq');
+
+  function applyFilter(raw){
+    var key = (raw || '').replace(/^#/, '').toLowerCase();
+    var isProduct = Object.prototype.hasOwnProperty.call(PRODUCT_TITLES, key);
+    var activeKey = isProduct ? key : 'all';
+
+    tabs.forEach(function(tab){
+      tab.classList.toggle('active', tab.getAttribute('data-filter') === activeKey);
+    });
+
+    sections.forEach(function(sec){
+      var prod = sec.getAttribute('data-product');
+      var show = !isProduct || prod === key;
+      sec.hidden = !show;
+      if(show && isProduct){
+        var first = sec.querySelector('details');
+        if(first){ first.open = true; }
+      }
+    });
+
+    document.title = isProduct ? PRODUCT_TITLES[key] : DEFAULT_TITLE;
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(e){
+      e.preventDefault();
+      var filter = tab.getAttribute('data-filter');
+      var nextHash = filter === 'all' ? '#all' : '#' + filter;
+      if(location.hash !== nextHash){
+        history.replaceState(null, '', nextHash);
+      }
+      applyFilter(filter);
+    });
+  });
+
+  window.addEventListener('hashchange', function(){
+    applyFilter(location.hash);
+  });
+
+  applyFilter(location.hash);
+})();
+</script>
 </body>
 </html>
