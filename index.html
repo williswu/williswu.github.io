@@ -97,7 +97,6 @@ a:hover{text-decoration:underline}
 }
 .link-arrow::after{content:"›";font-size:19px;line-height:1;transition:transform .18s ease}
 .link-arrow:hover::after{transform:translateX(3px)}
-.dark-band .link-arrow{color:var(--accent-dark)}
 
 /* Hero Band */
 .hero-band{
@@ -124,55 +123,38 @@ a:hover{text-decoration:underline}
 
 /* Full-bleed Product Stages */
 .stage{padding:96px 0;scroll-margin-top:52px}
-.dark-band{
-  background:radial-gradient(90% 60% at 50% 18%,#162133 0%,#000000 68%);
-  color:var(--ink-dark);
-}
-.dark-mint-band{
-  background:radial-gradient(90% 60% at 50% 18%,#0f2924 0%,#050b0a 48%,#000000 76%);
-  color:var(--ink-dark);
-}
-.dark-mint-band .eyebrow span{color:var(--muted-dark)}
-.dark-mint-band .stage-desc{color:#d2d2d7}
-.dark-mint-band .stage-desc-en{color:var(--muted-dark)}
-.dark-mint-band .video-stage{
-  border-color:var(--hairline-dark);
-  box-shadow:0 30px 90px rgba(45,212,191,.16),0 20px 60px rgba(0,0,0,.65);
-}
-.dark-mint-band .bento-tile{
-  background:var(--surface-dark);
-  border:1px solid rgba(45,212,191,.16);
-}
-.dark-mint-band .bento-kicker{color:#fff}
-.dark-mint-band .bento-kicker em{color:#2dd4bf}
-.dark-mint-band .bento-copy{color:var(--muted-dark)}
-.dark-mint-band .link-arrow{color:#2dd4bf}
-.btn-pill.mint{background:linear-gradient(135deg,#2dd4bf,#30d158);color:#042019;font-weight:600}
-.btn-pill.mint:hover{background:linear-gradient(135deg,#3be0cb,#3be066)}
-.btn-pill.outline-mint{background:transparent;color:#2dd4bf;border:1px solid rgba(45,212,191,.55)}
-.btn-pill.outline-mint:hover{background:rgba(45,212,191,.1)}
+.btn-pill.mint{background:linear-gradient(135deg,#0d9488,#059669);color:#ffffff;font-weight:600}
+.btn-pill.mint:hover{background:linear-gradient(135deg,#0f766e,#047857)}
+.btn-pill.outline-mint{background:transparent;color:#0d9488;border:1px solid rgba(13,148,136,.55)}
+.btn-pill.outline-mint:hover{background:rgba(13,148,136,.08)}
 .grad-mint{
-  background:linear-gradient(120deg,#ffffff 12%,#2dd4bf 55%,#30d158 100%);
+  background:linear-gradient(120deg,#1d1d1f 15%,#0d9488 60%,#059669 100%);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+#tidyport .bento-kicker em{color:#0d9488}
+#tidyport .link-arrow{color:#0d9488}
+#tidyport .bento-copy code{
+  font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  background:rgba(0,0,0,.06);padding:2px 6px;border-radius:6px;color:var(--ink);font-size:12.5px;
 }
 .install-grid{
   display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-bottom:36px;
 }
 .install-card{
-  background:rgba(22,22,23,.92);border:1px solid rgba(45,212,191,.22);
+  background:var(--bg-alt);border:1px solid rgba(13,148,136,.22);
   border-radius:var(--radius-md);padding:24px;
   display:flex;flex-direction:column;gap:12px;
 }
 .install-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .install-badge{
   font-size:11px;font-weight:600;padding:3px 10px;border-radius:999px;
-  background:rgba(45,212,191,.14);color:#2dd4bf;border:1px solid rgba(45,212,191,.3);
+  background:rgba(13,148,136,.12);color:#0f766e;border:1px solid rgba(13,148,136,.28);
 }
-.install-badge.gh{background:rgba(255,255,255,.08);color:#d2d2d7;border-color:rgba(255,255,255,.18)}
-.install-card h3{font-size:16px;font-weight:600;color:#fff}
+.install-badge.gh{background:rgba(0,0,0,.05);color:#424245;border-color:rgba(0,0,0,.12)}
+.install-card h3{font-size:16px;font-weight:600;color:var(--ink)}
 .install-cmd-box{
   display:flex;align-items:center;justify-content:space-between;gap:10px;
-  background:#0a0d0c;border:1px solid rgba(255,255,255,.12);
+  background:#1d1d1f;border:1px solid rgba(0,0,0,.12);
   border-radius:12px;padding:10px 12px;
 }
 .install-cmd-box code{
@@ -180,21 +162,21 @@ a:hover{text-decoration:underline}
   font-size:12.5px;color:#a7f3d0;overflow-x:auto;white-space:nowrap;
 }
 .copy-btn{
-  flex-shrink:0;cursor:pointer;border:1px solid rgba(45,212,191,.4);
-  background:rgba(45,212,191,.12);color:#2dd4bf;
+  flex-shrink:0;cursor:pointer;border:1px solid rgba(45,212,191,.45);
+  background:rgba(45,212,191,.16);color:#5eead4;
   border-radius:8px;padding:5px 11px;font-size:12px;font-weight:500;
   transition:background .18s ease,color .18s ease;
 }
-.copy-btn:hover{background:rgba(45,212,191,.24)}
-.copy-btn.copied{background:#30d158;color:#042019;border-color:#30d158}
-.install-links{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted-dark)}
-.install-links a{color:#2dd4bf}
+.copy-btn:hover{background:rgba(45,212,191,.28)}
+.copy-btn.copied{background:#10b981;color:#ffffff;border-color:#10b981}
+.install-links{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.install-links a{color:#0f766e;font-weight:500}
 .install-note{
-  text-align:center;font-size:13.5px;color:var(--muted-dark);margin-bottom:36px;line-height:1.7;
+  text-align:center;font-size:13.5px;color:var(--muted);margin-bottom:36px;line-height:1.7;
 }
 .install-note code{
   font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace;
-  background:rgba(255,255,255,.08);padding:2px 6px;border-radius:6px;color:#e5e7eb;font-size:12.5px;
+  background:rgba(0,0,0,.06);padding:2px 6px;border-radius:6px;color:var(--ink);font-size:12.5px;
 }
 @media(max-width:840px){.install-grid{grid-template-columns:1fr}}
 .light-alt-band{background:var(--bg-alt);color:var(--ink)}
@@ -212,7 +194,6 @@ a:hover{text-decoration:underline}
   font-size:15px;font-weight:600;letter-spacing:.01em;text-align:left;line-height:1.25;
 }
 .eyebrow span{display:block;font-size:12px;font-weight:500;color:var(--muted)}
-.dark-band .eyebrow span{color:var(--muted-dark)}
 
 .stage-title{
   font-size:clamp(32px,5vw,52px);
@@ -220,7 +201,7 @@ a:hover{text-decoration:underline}
   margin-bottom:18px;
 }
 .grad-blue{
-  background:linear-gradient(120deg,#ffffff 15%,#6cb4ff 55%,#2997ff 100%);
+  background:linear-gradient(120deg,#1d1d1f 15%,#0071e3 60%,#2563eb 100%);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;
 }
 .grad-music{
@@ -234,11 +215,9 @@ a:hover{text-decoration:underline}
 .stage-desc{
   font-size:18px;line-height:1.6;color:var(--muted);margin-bottom:10px;
 }
-.dark-band .stage-desc{color:#d2d2d7}
 .stage-desc-en{
   font-size:14.5px;line-height:1.6;color:var(--muted);
 }
-.dark-band .stage-desc-en{color:var(--muted-dark)}
 
 /* Keynote Video Stage */
 .video-stage{
@@ -247,10 +226,6 @@ a:hover{text-decoration:underline}
   background:#050608;
   border:1px solid var(--hairline);
   box-shadow:0 28px 70px rgba(0,0,0,.16);
-}
-.dark-band .video-stage{
-  border-color:var(--hairline-dark);
-  box-shadow:0 30px 90px rgba(41,151,255,.14),0 20px 60px rgba(0,0,0,.65);
 }
 .video-stage video{width:100%;display:block;aspect-ratio:16/9;background:#050608}
 
@@ -266,10 +241,6 @@ a:hover{text-decoration:underline}
   padding:28px 28px 30px;
   display:flex;flex-direction:column;justify-content:space-between;gap:12px;
 }
-.dark-band .bento-tile{
-  background:var(--surface-dark);
-  border:1px solid rgba(255,255,255,.08);
-}
 .light-alt-band .bento-tile{
   background:#ffffff;
 }
@@ -284,12 +255,9 @@ a:hover{text-decoration:underline}
   font-size:clamp(24px,3vw,32px);
   font-weight:700;letter-spacing:-.025em;line-height:1.15;
 }
-.dark-band .bento-kicker{color:#fff}
 .bento-kicker em{font-style:normal;color:var(--accent)}
-.dark-band .bento-kicker em{color:var(--accent-dark)}
 .bento-title{font-size:17px;font-weight:600;margin-bottom:4px}
 .bento-copy{font-size:14.5px;line-height:1.6;color:var(--muted)}
-.dark-band .bento-copy{color:var(--muted-dark)}
 
 /* About & Corporate Info */
 .about-head{text-align:center;margin-bottom:48px}
@@ -536,8 +504,8 @@ footer{
     </div>
   </section>
 
-  <!-- TidyPort: Dark Mint Tech Stage -->
-  <section id="tidyport" class="stage dark-mint-band">
+  <!-- TidyPort: Light Mint Tech Stage -->
+  <section id="tidyport" class="stage light-band">
     <div class="wrap">
       <div class="stage-header reveal">
         <div class="app-badge-row">
@@ -639,8 +607,8 @@ footer{
     </div>
   </section>
 
-  <!-- CinePort: Dark Cinema Stage -->
-  <section id="cineport" class="stage dark-band">
+  <!-- CinePort: Light Alt Cinema Stage -->
+  <section id="cineport" class="stage light-alt-band">
     <div class="wrap">
       <div class="stage-header reveal">
         <div class="app-badge-row">
