@@ -63,12 +63,13 @@ footer{margin-top:44px;padding-top:20px;border-top:1px solid #eee;color:#86868b;
 </div>
 
 <h1>技术支持 · Support</h1>
-<p class="intro">苏州澹宸信息科技有限公司旗下 <strong>One Music</strong>、<strong>HomePort</strong>、<strong>CinePort 影港</strong>、<strong>单词宠物（WordPet）</strong> 与 <strong>错题宠物（NotePet）</strong> 的常见问题解答如下。如需人工协助，请发邮件至：<strong><a href="mailto:support@szdanchen.cn">support@szdanchen.cn</a></strong>。</p>
+<p class="intro">苏州澹宸信息科技有限公司旗下 <strong>One Music</strong>、<strong>HomePort</strong>、<strong>TidyPort 净港</strong>、<strong>CinePort 影港</strong>、<strong>单词宠物（WordPet）</strong> 与 <strong>错题宠物（NotePet）</strong> 的常见问题解答如下。如需人工协助，请发邮件至：<strong><a href="mailto:support@szdanchen.cn">support@szdanchen.cn</a></strong>。</p>
 
 <nav class="tabs" aria-label="按产品筛选常见问题">
   <a class="tab-pill active" data-filter="all" href="#all">全部产品</a>
   <a class="tab-pill" data-filter="onemusic" href="#onemusic">One Music</a>
   <a class="tab-pill" data-filter="homeport" href="#homeport">HomePort</a>
+  <a class="tab-pill" data-filter="tidyport" href="#tidyport">TidyPort 净港</a>
   <a class="tab-pill" data-filter="cineport" href="#cineport">CinePort 影港</a>
   <a class="tab-pill" data-filter="wordpet" href="#wordpet">单词宠物</a>
   <a class="tab-pill" data-filter="notepet" href="#notepet">错题宠物</a>
@@ -130,7 +131,8 @@ footer{margin-top:44px;padding-top:20px;border-top:1px solid #eee;color:#86868b;
       </div>
     </div>
     <div class="quick-links">
-      <a href="/homeport-beta/">TestFlight 公测指南 →</a>
+      <a href="https://apps.apple.com/us/app/id6842804213" target="_blank" rel="noopener">App Store 正式版 →</a>
+      <a href="/homeport-beta/">TestFlight 公测 →</a>
     </div>
   </div>
 
@@ -210,17 +212,48 @@ footer{margin-top:44px;padding-top:20px;border-top:1px solid #eee;color:#86868b;
   </details>
 </section>
 
+<section id="tidyport" class="product-faq" data-product="tidyport">
+  <div class="product-head">
+    <div class="product-id">
+      <img class="product-icon" src="/assets/tidyport-icon.png" alt="TidyPort 净港">
+      <div>
+        <h2>TidyPort · 净港</h2>
+        <div class="product-sub">fnOS / Synology / QNAP · Go 开源免费自托管</div>
+      </div>
+    </div>
+    <div class="quick-links">
+      <a href="https://github.com/williswu/tidyport" target="_blank" rel="noopener">GitHub 仓库 →</a>
+      <a href="/#tidyport">安装命令与镜像 →</a>
+    </div>
+  </div>
+
+  <details>
+    <summary>如何安装 TidyPort？默认访问端口是多少？</summary>
+    <p>支持 Docker / 一键脚本部署（兼容 ARM64 与 x86_64 架构，适配飞牛 fnOS、群晖 Synology、威联通 QNAP）。国内 NAS 用户推荐使用国内高速镜像：<code>curl -fsSL https://www.szdanchen.cn/dl/tidyport/install.sh | bash</code>。部署完成后，在浏览器访问 <code>http://&lt;NAS-IP&gt;:18900</code> 即可进入 Web UI，也可通过 <code>TIDYPORT_PORT</code> 环境变量自定义端口。</p>
+  </details>
+
+  <details>
+    <summary>如何挂载媒体目录卷（Volume）？</summary>
+    <p>安装时可通过环境变量 <code>TIDYPORT_MEDIA_DIR</code> 指定你的 NAS 影视存储根目录（或在 <code>docker-compose.yml</code> 中配置卷映射）。请确保容器对媒体目录拥有读写权限，以便执行重命名与移入隔离区操作。</p>
+  </details>
+
+  <details>
+    <summary>整理文件会误删我的片源吗？如何回滚？</summary>
+    <p>不会。TidyPort 采用 Dry-Run 预览确认机制与 5 步防误杀硬门控，所有变更需预览确认后才执行；默认<strong>零物理删除</strong>，待清理文件仅移入 <code>_待清理_隔离区</code>，且每一次操作均记录于本地 SQLite 事务日志中，可在 Web UI 中随时一键 Undo 回滚。</p>
+  </details>
+</section>
+
 <section id="cineport" class="product-faq" data-product="cineport">
   <div class="product-head">
     <div class="product-id">
       <img class="product-icon" src="/assets/cineport-icon.png" alt="CinePort 影港">
       <div>
         <h2>CinePort · 影港</h2>
-        <div class="product-sub">iPhone / iPad / Apple TV · TestFlight 公测筹备中</div>
+        <div class="product-sub">iPhone / iPad / Apple TV · TestFlight 公开公测中</div>
       </div>
     </div>
     <div class="quick-links">
-      <a href="mailto:support@szdanchen.cn?subject=CinePort%20%E5%BD%B1%E6%B8%AF%E6%8A%A2%E5%85%88%E4%BD%93%E9%AA%8C">联系抢先体验 →</a>
+      <a href="https://testflight.apple.com/join/azrpRR4E" target="_blank" rel="noopener">参加 TestFlight 公测 →</a>
     </div>
   </div>
 
@@ -272,7 +305,7 @@ footer{margin-top:44px;padding-top:20px;border-top:1px solid #eee;color:#86868b;
 
 <div class="en">
   <h2>English Support</h2>
-  <p>For technical support, bug reports, feedback, account inquiries, or purchase restoration assistance across <strong>One Music</strong>, <strong>HomePort</strong>, <strong>CinePort</strong>, <strong>WordPet (单词宠物)</strong>, and <strong>NotePet (错题宠物)</strong>, please email <strong><a href="mailto:support@szdanchen.cn">support@szdanchen.cn</a></strong>. We typically respond within 1–2 business days.<br>
+  <p>For technical support, bug reports, feedback, account inquiries, or purchase restoration assistance across <strong>One Music</strong>, <strong>HomePort</strong>, <strong>TidyPort</strong>, <strong>CinePort</strong>, <strong>WordPet (单词宠物)</strong>, and <strong>NotePet (错题宠物)</strong>, please email <strong><a href="mailto:support@szdanchen.cn">support@szdanchen.cn</a></strong>. We typically respond within 1–2 business days.<br>
   Developer: <strong>Suzhou Danchen Information Technology Co., Ltd</strong> (苏州澹宸信息科技有限公司).</p>
 </div>
 

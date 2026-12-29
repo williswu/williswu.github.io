@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>苏州澹宸信息科技有限公司 · Suzhou Danchen Information Technology Co., Ltd</title>
-<meta name="description" content="苏州澹宸信息科技有限公司（Suzhou Danchen Information Technology Co., Ltd）专注打造纯净、离线优先、无广告的高体验 Apple 平台应用。旗下产品：One Music 多音源音乐播放器、HomePort 远程桌面、CinePort 影港、单词宠物（WordPet）、错题宠物（NotePet）。">
+<meta name="description" content="苏州澹宸信息科技有限公司（Suzhou Danchen Information Technology Co., Ltd）专注打造纯净、离线优先、无广告的高体验应用。旗下「Port 三大体系」：HomePort 远程桌面、TidyPort 净港 NAS AI 整理管家、CinePort 影港；以及 One Music 多音源音乐播放器、单词宠物（WordPet）、错题宠物（NotePet）。">
 <link rel="icon" href="assets/danchen-mark.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/danchen-mark.png">
 <style>
@@ -128,6 +128,75 @@ a:hover{text-decoration:underline}
   background:radial-gradient(90% 60% at 50% 18%,#162133 0%,#000000 68%);
   color:var(--ink-dark);
 }
+.dark-mint-band{
+  background:radial-gradient(90% 60% at 50% 18%,#0f2924 0%,#050b0a 48%,#000000 76%);
+  color:var(--ink-dark);
+}
+.dark-mint-band .eyebrow span{color:var(--muted-dark)}
+.dark-mint-band .stage-desc{color:#d2d2d7}
+.dark-mint-band .stage-desc-en{color:var(--muted-dark)}
+.dark-mint-band .video-stage{
+  border-color:var(--hairline-dark);
+  box-shadow:0 30px 90px rgba(45,212,191,.16),0 20px 60px rgba(0,0,0,.65);
+}
+.dark-mint-band .bento-tile{
+  background:var(--surface-dark);
+  border:1px solid rgba(45,212,191,.16);
+}
+.dark-mint-band .bento-kicker{color:#fff}
+.dark-mint-band .bento-kicker em{color:#2dd4bf}
+.dark-mint-band .bento-copy{color:var(--muted-dark)}
+.dark-mint-band .link-arrow{color:#2dd4bf}
+.btn-pill.mint{background:linear-gradient(135deg,#2dd4bf,#30d158);color:#042019;font-weight:600}
+.btn-pill.mint:hover{background:linear-gradient(135deg,#3be0cb,#3be066)}
+.btn-pill.outline-mint{background:transparent;color:#2dd4bf;border:1px solid rgba(45,212,191,.55)}
+.btn-pill.outline-mint:hover{background:rgba(45,212,191,.1)}
+.grad-mint{
+  background:linear-gradient(120deg,#ffffff 12%,#2dd4bf 55%,#30d158 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.install-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-bottom:36px;
+}
+.install-card{
+  background:rgba(22,22,23,.92);border:1px solid rgba(45,212,191,.22);
+  border-radius:var(--radius-md);padding:24px;
+  display:flex;flex-direction:column;gap:12px;
+}
+.install-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.install-badge{
+  font-size:11px;font-weight:600;padding:3px 10px;border-radius:999px;
+  background:rgba(45,212,191,.14);color:#2dd4bf;border:1px solid rgba(45,212,191,.3);
+}
+.install-badge.gh{background:rgba(255,255,255,.08);color:#d2d2d7;border-color:rgba(255,255,255,.18)}
+.install-card h3{font-size:16px;font-weight:600;color:#fff}
+.install-cmd-box{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:#0a0d0c;border:1px solid rgba(255,255,255,.12);
+  border-radius:12px;padding:10px 12px;
+}
+.install-cmd-box code{
+  font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  font-size:12.5px;color:#a7f3d0;overflow-x:auto;white-space:nowrap;
+}
+.copy-btn{
+  flex-shrink:0;cursor:pointer;border:1px solid rgba(45,212,191,.4);
+  background:rgba(45,212,191,.12);color:#2dd4bf;
+  border-radius:8px;padding:5px 11px;font-size:12px;font-weight:500;
+  transition:background .18s ease,color .18s ease;
+}
+.copy-btn:hover{background:rgba(45,212,191,.24)}
+.copy-btn.copied{background:#30d158;color:#042019;border-color:#30d158}
+.install-links{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted-dark)}
+.install-links a{color:#2dd4bf}
+.install-note{
+  text-align:center;font-size:13.5px;color:var(--muted-dark);margin-bottom:36px;line-height:1.7;
+}
+.install-note code{
+  font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  background:rgba(255,255,255,.08);padding:2px 6px;border-radius:6px;color:#e5e7eb;font-size:12.5px;
+}
+@media(max-width:840px){.install-grid{grid-template-columns:1fr}}
 .light-alt-band{background:var(--bg-alt);color:var(--ink)}
 .light-band{background:var(--bg-light);color:var(--ink)}
 
@@ -297,6 +366,7 @@ footer{
     <nav class="nav-links" aria-label="主导航">
       <a href="#onemusic">One Music</a>
       <a href="#homeport">HomePort</a>
+      <a href="#tidyport">TidyPort 净港</a>
       <a href="#cineport">CinePort 影港</a>
       <a href="#wordpet">单词宠物</a>
       <a href="#notepet">错题宠物</a>
@@ -315,14 +385,15 @@ footer{
       <img class="hero-logo" src="assets/danchen-logo-full.png" alt="苏州澹宸信息科技有限公司 Suzhou Danchen Information Technology Co., Ltd">
       <h1 class="hero-title">纯净体验，为 Apple 平台而生。</h1>
       <p class="hero-sub">
-        无广告打扰、重细节打磨、守用户隐私——覆盖「Port 家庭数字家族」（HomePort 远程桌面 · CinePort 影港）、「Pet 儿童学习家族」（单词宠物 · 错题宠物）与 One Music 多音源播放器。
+        无广告打扰、重细节打磨、守用户隐私——全面升级「<strong>Port 三大体系</strong>」（HomePort 远港远程桌面 · TidyPort 净港 NAS AI 整理 · CinePort 影港私人影院）、「Pet 儿童学习家族」（单词宠物 · 错题宠物）与 One Music 多音源播放器，共 6 款匠心产品。
       </p>
       <p class="hero-sub-en">
-        Building ad-free, high-craft, privacy-respecting apps for Apple platforms — across the Port family (HomePort &amp; CinePort), the Pet learning family (WordPet &amp; NotePet), and One Music.
+        Building ad-free, high-craft, privacy-respecting software across 6 products: the Port Trio (HomePort Remote, TidyPort AI NAS Organizer &amp; CinePort Cinema), the Pet Learning Family (WordPet &amp; NotePet), and One Music.
       </p>
       <div class="cta-row">
         <a class="btn-pill" href="#onemusic">One Music</a>
-        <a class="btn-pill outline" href="#homeport">HomePort</a>
+        <a class="btn-pill outline" href="#homeport">HomePort 远港</a>
+        <a class="btn-pill outline" href="#tidyport">TidyPort 净港</a>
         <a class="btn-pill outline" href="#cineport">CinePort 影港</a>
         <a class="btn-pill outline" href="#wordpet">单词宠物</a>
         <a class="btn-pill outline" href="#notepet">错题宠物</a>
@@ -457,9 +528,113 @@ footer{
       </div>
 
       <div class="cta-row reveal">
-        <a class="btn-pill" href="homeport-beta/">免费参加 TestFlight 公测</a>
+        <a class="btn-pill" href="https://apps.apple.com/us/app/id6842804213" target="_blank" rel="noopener">App Store 下载正式版</a>
+        <a class="btn-pill outline" href="homeport-beta/">TestFlight 公测</a>
         <a class="link-arrow" href="support/#homeport">查看技术支持与 FAQ</a>
         <a class="link-arrow" href="privacy/#homeport">隐私政策</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TidyPort: Dark Mint Tech Stage -->
+  <section id="tidyport" class="stage dark-mint-band">
+    <div class="wrap">
+      <div class="stage-header reveal">
+        <div class="app-badge-row">
+          <img class="app-icon-sm" src="assets/tidyport-icon.png" alt="TidyPort 净港 Icon">
+          <div class="eyebrow">
+            TidyPort · 净港
+            <span>fnOS / Synology / QNAP · Port 三大体系 · 开源免费自托管</span>
+          </div>
+        </div>
+        <h2 class="stage-title grad-mint">杂乱 NAS 片库，<br>AI 一键洗出满屏海报墙。</h2>
+        <p class="stage-desc">
+          面向飞牛 fnOS、群晖 Synology 与威联通 QNAP 的 NAS AI 智能文件整理管家。Go 单二进制常驻内存不足 50 MB，结合 AI 上下文消歧与 5 步防误杀硬门控，安全整理影视剧集与字幕，直接为 CinePort 影港洗出满屏高清海报墙。
+        </p>
+        <p class="stage-desc-en">
+          An ultra-lightweight (&lt;50 MB RAM) Go self-hosted AI media organizer for fnOS, Synology, and QNAP NAS. Context-aware AI disambiguation, 5-step safety gates, Dry-Run preview, zero physical deletion by default, and one-click SQLite Undo — built to feed CinePort with spotless poster walls.
+        </p>
+      </div>
+
+      <div class="video-stage reveal">
+        <video controls playsinline preload="metadata" poster="assets/tidyport-poster.jpg">
+          <source src="assets/tidyport-keynote.mp4" type="video/mp4">
+          您的浏览器不支持 HTML5 视频播放。
+        </video>
+      </div>
+
+      <div class="bento">
+        <div class="bento-tile span-5 reveal">
+          <div class="bento-kicker">Go 单二进制 · <em>&lt;50 MB</em></div>
+          <div>
+            <div class="bento-title">极低内存，老款 NAS 轻松常驻</div>
+            <p class="bento-copy">原生 Go 编译单二进制，支持 ARM64 / x86_64 Docker 一键部署，兼容飞牛 fnOS、群晖 Synology 与威联通 QNAP。</p>
+          </div>
+        </div>
+        <div class="bento-tile span-7 reveal">
+          <div class="bento-kicker">AI 消歧 · <em>5 步防误杀</em></div>
+          <div>
+            <div class="bento-title">疑难命名精准纠偏与字幕对齐</div>
+            <p class="bento-copy">读懂「sjb爸爸」「xd联盟」「大丨风杀」等疑难命名，联合目录、体积与字幕上下文精准纠偏；自动对齐 .srt / .ass 外挂字幕并支持画质智能去重。</p>
+          </div>
+        </div>
+        <div class="bento-tile span-7 reveal">
+          <div class="bento-kicker">Dry-Run · <em>零物理删除</em></div>
+          <div>
+            <div class="bento-title">安全预览 + 隔离区 + 一键 Undo</div>
+            <p class="bento-copy">先 Dry-Run 预览全部变更再执行；默认零物理删除（移入 <code>_待清理_隔离区</code>），完整 SQLite 事务日志支持随时一键回滚。</p>
+          </div>
+        </div>
+        <div class="bento-tile span-5 reveal">
+          <div class="bento-kicker">Port 联动 · <em>直通影港</em></div>
+          <div>
+            <div class="bento-title">洗出满屏高清海报墙</div>
+            <p class="bento-copy">整理结果即符合标准影视命名规范，配合 CinePort 影港免 Key 刮削，打开电视就是满屏高清海报墙。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="install-grid reveal">
+        <div class="install-card">
+          <div class="install-card-head">
+            <h3>国内高速 Mirror</h3>
+            <span class="install-badge">推荐国内 NAS 用户</span>
+          </div>
+          <div class="install-cmd-box">
+            <code id="cmd-mirror">curl -fsSL https://www.szdanchen.cn/dl/tidyport/install.sh | bash</code>
+            <button type="button" class="copy-btn" data-copy-target="cmd-mirror">复制命令</button>
+          </div>
+          <div class="install-links">
+            <span>直链下载：</span>
+            <a href="https://www.szdanchen.cn/dl/tidyport/install.sh" target="_blank" rel="noopener">install.sh</a>
+            <a href="https://www.szdanchen.cn/dl/tidyport/docker-compose.yml" target="_blank" rel="noopener">docker-compose.yml</a>
+          </div>
+        </div>
+
+        <div class="install-card">
+          <div class="install-card-head">
+            <h3>GitHub 官方源</h3>
+            <span class="install-badge gh">开源仓库</span>
+          </div>
+          <div class="install-cmd-box">
+            <code id="cmd-github">curl -fsSL https://raw.githubusercontent.com/williswu/tidyport/main/install.sh | bash</code>
+            <button type="button" class="copy-btn" data-copy-target="cmd-github">复制命令</button>
+          </div>
+          <div class="install-links">
+            <span>官方仓库：</span>
+            <a href="https://github.com/williswu/tidyport" target="_blank" rel="noopener">github.com/williswu/tidyport</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="install-note reveal">
+        默认 Web UI 地址：<code>http://&lt;NAS-IP&gt;:18900</code> · 支持通过环境变量 <code>TIDYPORT_MEDIA_DIR</code>（媒体目录）与 <code>TIDYPORT_PORT</code>（自定义端口）灵活配置 · 兼容飞牛 fnOS / 群晖 Synology / 威联通 QNAP。
+      </p>
+
+      <div class="cta-row reveal">
+        <a class="btn-pill mint" href="https://github.com/williswu/tidyport" target="_blank" rel="noopener">访问 GitHub 开源仓库</a>
+        <a class="link-arrow" href="support/#tidyport">查看技术支持与 FAQ</a>
+        <a class="link-arrow" href="privacy/#tidyport">隐私政策</a>
       </div>
     </div>
   </section>
@@ -676,10 +851,10 @@ footer{
         <div class="about-prose">
           <h3>企业简介 · Company Profile</h3>
           <p>
-            <strong>苏州澹宸信息科技有限公司</strong>成立于 2025 年 5 月，位于江苏省苏州市昆山市。公司聚焦移动端软件设计，坚持“零广告、重体验、守隐私”的产品理念，旗下布局「Port 家庭数字家族」（<strong>HomePort</strong> 远程桌面 · <strong>CinePort 影港</strong>）、「Pet 儿童学习家族」（<strong>单词宠物</strong> · <strong>错题宠物</strong>）与多音源音乐播放器（<strong>One Music</strong>）。
+            <strong>苏州澹宸信息科技有限公司</strong>成立于 2025 年 5 月，位于江苏省苏州市昆山市。公司坚持“零广告、重体验、守隐私”的产品理念，旗下布局「<strong>Port 三大体系</strong>」（<strong>HomePort 远港</strong>远程桌面 · <strong>TidyPort 净港</strong> NAS AI 整理管家 · <strong>CinePort 影港</strong>家庭私人影院）、「Pet 儿童学习家族」（<strong>单词宠物</strong> · <strong>错题宠物</strong>）与多音源音乐播放器（<strong>One Music</strong>）。
           </p>
           <p class="en">
-            Suzhou Danchen Information Technology Co., Ltd (founded May 2025 in Kunshan, Suzhou, Jiangsu Province, China) is an independent software studio focused on developing safe, ad-free, high-craft applications for Apple platforms (iOS, iPadOS &amp; tvOS).
+            Suzhou Danchen Information Technology Co., Ltd (founded May 2025 in Kunshan, Suzhou, Jiangsu Province, China) is an independent software studio focused on building safe, ad-free, high-craft software — spanning the Port Trio (HomePort Remote, TidyPort &amp; CinePort), the Pet Learning Family (WordPet &amp; NotePet), and One Music.
           </p>
         </div>
 
@@ -711,7 +886,8 @@ footer{
       <span>© 2025–2026 苏州澹宸信息科技有限公司 · Suzhou Danchen Information Technology Co., Ltd. All rights reserved. · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">苏ICP备2026101607号</a></span>
       <div class="foot-links">
         <a href="/">首页 Home</a>
-        <a href="homeport-beta/">HomePort 公测</a>
+        <a href="https://apps.apple.com/us/app/id6842804213" target="_blank" rel="noopener">HomePort 正式版</a>
+        <a href="#tidyport">TidyPort 净港</a>
         <a href="#cineport">CinePort 影港</a>
         <a href="beta/">单词宠物公测</a>
         <a href="https://testflight.apple.com/join/G2AaXK48" target="_blank" rel="noopener">错题宠物内测</a>
@@ -741,6 +917,32 @@ footer{
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   els.forEach(function(el){ io.observe(el); });
+})();
+(function(){
+  document.querySelectorAll('.copy-btn[data-copy-target]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var el = document.getElementById(btn.getAttribute('data-copy-target'));
+      if(!el) return;
+      var text = el.textContent.trim();
+      var done = function(){
+        var orig = btn.textContent;
+        btn.textContent = '已复制 ✓';
+        btn.classList.add('copied');
+        setTimeout(function(){ btn.textContent = orig; btn.classList.remove('copied'); }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
 })();
 </script>
 </body>
