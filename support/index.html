@@ -6,6 +6,9 @@
 <title>技术支持与常见问题 · Support | 苏州澹宸信息科技有限公司</title>
 <meta name="description" content="苏州澹宸信息科技有限公司技术支持与常见问题中心：One Music、HomePort 远港、TidyPort 静港、CinePort 影港、WordPet 单词宠物、NotePet 错题宠物使用帮助与 FAQ。">
 <link rel="icon" href="/assets/danchen-mark.png" type="image/png">
+<script>
+(function(){try{var t=localStorage.getItem('danchen-theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();
+</script>
 <style>
 :root{
   --ink:#1d1d1f;--muted:#6e6e73;--accent:#0071e3;--line:#e5e5ea;--soft:#fbfbfd;
@@ -54,12 +57,38 @@ details p{margin:10px 0 2px;color:#3a3a3c;font-size:15px}
 .en{color:#555;font-size:14px;margin-top:36px;border-top:1px solid #eee;padding-top:22px}
 .en h2{font-size:18px;color:var(--ink);margin:0 0 10px}
 footer{margin-top:44px;padding-top:20px;border-top:1px solid #eee;color:#86868b;font-size:13px}
+.theme-toggle{
+  display:inline-flex;align-items:center;justify-content:center;padding:4px 10px;border-radius:999px;
+  border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;font-size:13px;
+}
+.theme-toggle:hover{background:rgba(128,128,128,.12)}
+:root[data-theme="dark"]{--ink:#f5f5f7;--muted:#a1a1a6;--accent:#2997ff;--line:rgba(255,255,255,.14);--soft:#161617}
+:root[data-theme="dark"] body{background:#000}
+:root[data-theme="dark"] .top,:root[data-theme="dark"] .tabs,:root[data-theme="dark"] .en,:root[data-theme="dark"] footer{border-color:var(--line)}
+:root[data-theme="dark"] .intro,:root[data-theme="dark"] details p,:root[data-theme="dark"] .en{color:#d1d1d6}
+:root[data-theme="dark"] footer{color:var(--muted)}
+:root[data-theme="dark"] .tab-pill{background:#1c1c1e;color:var(--ink)}
+:root[data-theme="dark"] .tab-pill:hover{background:#2c2c2e}
+:root[data-theme="dark"] .tab-pill.active{background:var(--accent);color:#fff}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--ink:#f5f5f7;--muted:#a1a1a6;--accent:#2997ff;--line:rgba(255,255,255,.14);--soft:#161617}
+  :root:not([data-theme="light"]) body{background:#000}
+  :root:not([data-theme="light"]) .top,:root:not([data-theme="light"]) .tabs,:root:not([data-theme="light"]) .en,:root:not([data-theme="light"]) footer{border-color:var(--line)}
+  :root:not([data-theme="light"]) .intro,:root:not([data-theme="light"]) details p,:root:not([data-theme="light"]) .en{color:#d1d1d6}
+  :root:not([data-theme="light"]) footer{color:var(--muted)}
+  :root:not([data-theme="light"]) .tab-pill{background:#1c1c1e;color:var(--ink)}
+  :root:not([data-theme="light"]) .tab-pill:hover{background:#2c2c2e}
+  :root:not([data-theme="light"]) .tab-pill.active{background:var(--accent);color:#fff}
+}
 </style>
 </head>
 <body>
 <div class="top">
   <a href="/">← 返回苏州澹宸信息科技有限公司官网</a>
-  <a href="/privacy/">隐私政策 Privacy</a>
+  <div style="display:flex;align-items:center;gap:12px">
+    <a href="/privacy/">隐私政策 Privacy</a>
+    <button type="button" class="theme-toggle" id="themeToggle" aria-label="切换深浅色模式">🌙</button>
+  </div>
 </div>
 
 <h1>技术支持 · Support</h1>
@@ -364,6 +393,30 @@ footer{margin-top:44px;padding-top:20px;border-top:1px solid #eee;color:#86868b;
   });
 
   applyFilter(location.hash);
+})();
+(function(){
+  var btn = document.getElementById('themeToggle');
+  if(!btn) return;
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+  function isDark(){
+    var attr = document.documentElement.getAttribute('data-theme');
+    if(attr === 'dark') return true;
+    if(attr === 'light') return false;
+    return mq.matches;
+  }
+  function sync(){
+    var d = isDark();
+    btn.textContent = d ? '☀️' : '🌙';
+    btn.setAttribute('aria-label', d ? '切换到浅色模式' : '切换到深色模式');
+  }
+  btn.addEventListener('click', function(){
+    var next = isDark() ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try{ localStorage.setItem('danchen-theme', next); }catch(e){}
+    sync();
+  });
+  if(mq.addEventListener){ mq.addEventListener('change', sync); }
+  sync();
 })();
 </script>
 </body>
