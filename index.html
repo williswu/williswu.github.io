@@ -110,6 +110,7 @@ a:hover{text-decoration:underline}
 .hero-logo{
   width:min(320px,76vw);height:auto;display:block;margin:0 auto 28px;
 }
+.hero-logo-dark{display:none}
 .hero-title{
   font-size:clamp(34px,5.6vw,60px);
   font-weight:700;letter-spacing:-.03em;line-height:1.12;
@@ -343,6 +344,8 @@ footer{
   --accent-hover:#40a3ff;
   --hairline:rgba(255,255,255,.14);
 }
+:root[data-theme="dark"] .hero-logo-light{display:none}
+:root[data-theme="dark"] .hero-logo-dark{display:block}
 :root[data-theme="dark"] .site-nav{background:rgba(18,18,20,.82)}
 :root[data-theme="dark"] .hero-band{background:radial-gradient(120% 80% at 50% 0%,#16161a 0%,var(--bg-hero) 65%,#000000 100%)}
 :root[data-theme="dark"] .light-alt-band .bento-tile{background:#1d1d1f;border:1px solid rgba(255,255,255,.08)}
@@ -370,6 +373,8 @@ footer{
     --accent-hover:#40a3ff;
     --hairline:rgba(255,255,255,.14);
   }
+  :root:not([data-theme="light"]) .hero-logo-light{display:none}
+  :root:not([data-theme="light"]) .hero-logo-dark{display:block}
   :root:not([data-theme="light"]) .site-nav{background:rgba(18,18,20,.82)}
   :root:not([data-theme="light"]) .hero-band{background:radial-gradient(120% 80% at 50% 0%,#16161a 0%,var(--bg-hero) 65%,#000000 100%)}
   :root:not([data-theme="light"]) .light-alt-band .bento-tile{background:#1d1d1f;border:1px solid rgba(255,255,255,.08)}
@@ -417,7 +422,8 @@ footer{
   <!-- Hero -->
   <section class="hero-band">
     <div class="wrap">
-      <img class="hero-logo" src="assets/danchen-logo-full.png" alt="苏州澹宸信息科技有限公司 Suzhou Danchen Information Technology Co., Ltd">
+      <img class="hero-logo hero-logo-light" src="assets/danchen-logo-full.png" alt="苏州澹宸信息科技有限公司 Suzhou Danchen Information Technology Co., Ltd">
+      <img class="hero-logo hero-logo-dark" src="assets/danchen-logo-full-dark.png" alt="苏州澹宸信息科技有限公司 Suzhou Danchen Information Technology Co., Ltd">
       <h1 class="hero-title">纯净体验，为 Apple 平台而生。</h1>
       <p class="hero-sub">
         无广告打扰、重细节打磨、守用户隐私——全面升级「<strong>Port 三大体系</strong>」（HomePort 远港 · TidyPort 静港 · CinePort 影港）、「Pet 儿童学习家族」（WordPet 单词宠物 · NotePet 错题宠物）与 One Music 多音源播放器，共 6 款匠心产品。
@@ -602,8 +608,8 @@ footer{
         <div class="bento-tile span-5 reveal">
           <div class="bento-kicker">Go 单二进制 · <em>&lt;50 MB</em></div>
           <div>
-            <div class="bento-title">极低内存，老款 NAS 轻松常驻</div>
-            <p class="bento-copy">原生 Go 编译单二进制，支持 ARM64 / x86_64 Docker 一键部署，兼容飞牛 fnOS、群晖 Synology 与威联通 QNAP。</p>
+            <div class="bento-title">极低内存，国内镜像自动兜底</div>
+            <p class="bento-copy">原生 Go 编译单二进制，支持 ARM64 / x86_64 Docker 一键部署；内置国内镜像加速与自动兜底策略，兼容飞牛 fnOS、群晖 Synology 与威联通 QNAP。</p>
           </div>
         </div>
         <div class="bento-tile span-7 reveal">
@@ -625,6 +631,20 @@ footer{
           <div>
             <div class="bento-title">洗出满屏高清海报墙</div>
             <p class="bento-copy">整理结果即符合标准影视命名规范，配合 CinePort 影港免 Key 刮削，打开电视就是满屏高清海报墙。</p>
+          </div>
+        </div>
+        <div class="bento-tile span-6 reveal">
+          <div class="bento-kicker">定时 · <em>增量巡检</em></div>
+          <div>
+            <div class="bento-title">新片入库自动感知</div>
+            <p class="bento-copy">支持 Cron 定时增量扫描新入库剧集与电影，仅处理新增与变更目录，NAS 零无效唤醒，真正做到无人值守。</p>
+          </div>
+        </div>
+        <div class="bento-tile span-6 reveal">
+          <div class="bento-kicker">Webhook · <em>多端战报</em></div>
+          <div>
+            <div class="bento-title">企微 / 飞书 / 钉钉 / TG 实时推送</div>
+            <p class="bento-copy">每次整理或巡检完成后自动推送结构化战报，新增入库、纠偏明细与隔离区变动一目了然。</p>
           </div>
         </div>
       </div>
@@ -663,7 +683,7 @@ footer{
       </div>
 
       <p class="install-note reveal">
-        默认 Web UI 地址：<code>http://&lt;NAS-IP&gt;:18900</code> · 支持通过环境变量 <code>TIDYPORT_MEDIA_DIR</code>（媒体目录）与 <code>TIDYPORT_PORT</code>（自定义端口）灵活配置 · 兼容飞牛 fnOS / 群晖 Synology / 威联通 QNAP。
+        默认 Web UI 地址：<code>http://&lt;NAS-IP&gt;:18900</code> · 内置国内镜像自动兜底 · 支持环境变量 <code>TIDYPORT_MEDIA_DIR</code> 与 <code>TIDYPORT_PORT</code> 灵活配置 · 兼容飞牛 fnOS / 群晖 Synology / 威联通 QNAP。
       </p>
 
       <div class="cta-row reveal">

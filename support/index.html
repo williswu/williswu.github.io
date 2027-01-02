@@ -270,6 +270,11 @@ footer{margin-top:44px;padding-top:20px;border-top:1px solid #eee;color:#86868b;
     <summary>整理文件会误删我的片源吗？如何回滚？</summary>
     <p>不会。TidyPort 采用 Dry-Run 预览确认机制与 5 步防误杀硬门控，所有变更需预览确认后才执行；默认<strong>零物理删除</strong>，待清理文件仅移入 <code>_待清理_隔离区</code>，且每一次操作均记录于本地 SQLite 事务日志中，可在 Web UI 中随时一键 Undo 回滚。</p>
   </details>
+
+  <details>
+    <summary>如何开启定时增量巡检与 Webhook 战报通知？</summary>
+    <p>可在 Web UI 设置页直接配置 Cron 定时增量巡检周期，仅针对新增或变更的影视目录自动整理；同时支持配置企业微信、飞书、钉钉或 Telegram Bot Webhook，每次巡检或整理完成后自动推送结构化战报。</p>
+  </details>
 </section>
 
 <section id="cineport" class="product-faq" data-product="cineport">
